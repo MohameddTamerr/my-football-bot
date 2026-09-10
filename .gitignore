@@ -1,0 +1,64 @@
+# ==============================================================================
+# Git Ignore Configuration - Football Analytics Platform
+# ==============================================================================
+
+# Secrets & Environment Variables (CRITICAL)
+.env
+.env.local
+.env.*.local
+*.env
+
+# Python Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Jupyter Notebook Checkpoints & Cache
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+.pytest_cache/
+
+# Logs & Error Dumps
+*.log
+*.err
+streamlit.log
+streamlit.err.log
+streamlit-*.log
+streamlit-*.err.log
+
+# Temporary & Lock Files
+~$*
+.DS_Store
+Thumbs.db
+
+# Exclude unorganized root files (organized copies exist in subdirectories)
+/clubs.csv
+/club_profiles.csv
+/injuries_data.csv
+/matches.csv
+/match_lineups.csv
+/match_metadata.csv
+/players.csv
+/sofascore_match_player_stats.csv
+/sofascore_match_team_stats.csv
+/standings.csv
+/powerbi (1).pbix
+/2-Data Cleaning.ipynb
+/Football Field Backgrounds by Slidesgo (1).pptx
+/Football_Analytics_Project_Documentation (1).docx
+/image.png
+/football_bot.py
+
+# Exclude legacy unorganized working directories
+Cleaned Data/
+my-football-bot/
+scratch/
+.git_old_bloated/
+.git_backup_old/

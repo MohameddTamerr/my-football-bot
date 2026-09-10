@@ -1,0 +1,1001 @@
+club_id,club_name,competition_id,season
+631,Chelsea FC,GB1,2016
+281,Manchester City,GB1,2016
+148,Tottenham Hotspur,GB1,2016
+11,Arsenal FC,GB1,2016
+985,Manchester United,GB1,2016
+31,Liverpool FC,GB1,2016
+29,Everton FC,GB1,2016
+379,West Ham United,GB1,2016
+180,Southampton FC,GB1,2016
+873,Crystal Palace,GB1,2016
+1003,Leicester City,GB1,2016
+512,Stoke City,GB1,2016
+1010,Watford FC,GB1,2016
+2288,Swansea City,GB1,2016
+3008,Hull City,GB1,2016
+289,Sunderland AFC,GB1,2016
+989,AFC Bournemouth,GB1,2016
+641,Middlesbrough FC,GB1,2016
+984,West Bromwich Albion,GB1,2016
+1132,Burnley FC,GB1,2016
+762,Newcastle United,GB2,2016
+405,Aston Villa,GB2,2016
+1123,Norwich City,GB2,2016
+22,Derby County,GB2,2016
+1035,Sheffield Wednesday,GB2,2016
+931,Fulham FC,GB2,2016
+703,Nottingham Forest,GB2,2016
+543,Wolverhampton Wanderers,GB2,2016
+1237,Brighton & Hove Albion,GB2,2016
+399,Leeds United,GB2,2016
+1039,Queens Park Rangers,GB2,2016
+603,Cardiff City,GB2,2016
+1032,Reading FC,GB2,2016
+698,Bristol City,GB2,2016
+1110,Huddersfield Town,GB2,2016
+1148,Brentford FC,GB2,2016
+337,Birmingham City,GB2,2016
+164,Blackburn Rovers,GB2,2016
+1071,Wigan Athletic,GB2,2016
+677,Ipswich Town,GB2,2016
+349,Barnsley FC,GB2,2016
+1194,Rotherham United,GB2,2016
+466,Preston North End,GB2,2016
+2963,Burton Albion,GB2,2016
+664,Zamalek SC,EGY1,2016
+7,Al Ahly FC,EGY1,2016
+23387,Smouha SC,EGY1,2016
+3595,Ismaily SC,EGY1,2016
+22702,Masr El Makasa,EGY1,2016
+9218,Enppi SC,EGY1,2016
+9094,El Masry SC,EGY1,2016
+18234,Wadi Degla FC,EGY1,2016
+3369,El Mokawloon SC,EGY1,2016
+9219,Tala'ea El Gaish,EGY1,2016
+10957,Petrojet,EGY1,2016
+3963,Ittihad Alexandria SC,EGY1,2016
+23222,Entag El Harby,EGY1,2016
+22507,Aswan SC,EGY1,2016
+22707,El Dakhlia SC,EGY1,2016
+39576,El Sharkia Zagazig,EGY1,2016
+23223,Tanta SC,EGY1,2016
+53722,El Nasr Tadeen,EGY1,2016
+418,Real Madrid,ES1,2016
+131,FC Barcelona,ES1,2016
+13,Atlético de Madrid,ES1,2016
+368,Sevilla FC,ES1,2016
+1049,Valencia CF,ES1,2016
+1050,Villarreal CF,ES1,2016
+621,Athletic Bilbao,ES1,2016
+681,Real Sociedad,ES1,2016
+940,Celta de Vigo,ES1,2016
+897,Deportivo de La Coruña,ES1,2016
+1108,Deportivo Alavés,ES1,2016
+1084,Málaga CF,ES1,2016
+472,UD Las Palmas,ES1,2016
+150,Real Betis Balompié,ES1,2016
+714,RCD Espanyol Barcelona,ES1,2016
+1533,SD Eibar,ES1,2016
+16795,Granada CF,ES1,2016
+1244,CD Leganés,ES1,2016
+2448,Sporting Gijón,ES1,2016
+331,CA Osasuna,ES1,2016
+27,Bayern Munich,L1,2016
+16,Borussia Dortmund,L1,2016
+15,Bayer 04 Leverkusen,L1,2016
+33,FC Schalke 04,L1,2016
+82,VfL Wolfsburg,L1,2016
+23826,RB Leipzig,L1,2016
+18,Borussia Mönchengladbach,L1,2016
+533,TSG 1899 Hoffenheim,L1,2016
+3,1.FC Köln,L1,2016
+39,1.FSV Mainz 05,L1,2016
+44,Hertha BSC,L1,2016
+86,SV Werder Bremen,L1,2016
+60,SC Freiburg,L1,2016
+41,Hamburger SV,L1,2016
+24,Eintracht Frankfurt,L1,2016
+167,FC Augsburg,L1,2016
+4795,FC Ingolstadt 04,L1,2016
+105,SV Darmstadt 98,L1,2016
+27,Bayern Munich,DFB,2016
+86,SV Werder Bremen,DFB,2016
+16,Borussia Dortmund,DFB,2016
+24,Eintracht Frankfurt,DFB,2016
+33,FC Schalke 04,DFB,2016
+131,FC Barcelona,CDR,2016
+621,Athletic Bilbao,CDR,2016
+418,Real Madrid,CDR,2016
+13,Atlético de Madrid,CDR,2016
+1049,Valencia CF,CDR,2016
+281,Manchester City,GB1,2017
+631,Chelsea FC,GB1,2017
+31,Liverpool FC,GB1,2017
+985,Manchester United,GB1,2017
+148,Tottenham Hotspur,GB1,2017
+11,Arsenal FC,GB1,2017
+29,Everton FC,GB1,2017
+1003,Leicester City,GB1,2017
+180,Southampton FC,GB1,2017
+379,West Ham United,GB1,2017
+873,Crystal Palace,GB1,2017
+762,Newcastle United,GB1,2017
+1010,Watford FC,GB1,2017
+512,Stoke City,GB1,2017
+1132,Burnley FC,GB1,2017
+984,West Bromwich Albion,GB1,2017
+2288,Swansea City,GB1,2017
+1237,Brighton & Hove Albion,GB1,2017
+989,AFC Bournemouth,GB1,2017
+1110,Huddersfield Town,GB1,2017
+931,Fulham FC,GB2,2017
+641,Middlesbrough FC,GB2,2017
+543,Wolverhampton Wanderers,GB2,2017
+405,Aston Villa,GB2,2017
+399,Leeds United,GB2,2017
+289,Sunderland AFC,GB2,2017
+3008,Hull City,GB2,2017
+1123,Norwich City,GB2,2017
+22,Derby County,GB2,2017
+1035,Sheffield Wednesday,GB2,2017
+603,Cardiff City,GB2,2017
+703,Nottingham Forest,GB2,2017
+698,Bristol City,GB2,2017
+1148,Brentford FC,GB2,2017
+337,Birmingham City,GB2,2017
+1032,Reading FC,GB2,2017
+1039,Queens Park Rangers,GB2,2017
+355,Bolton Wanderers,GB2,2017
+677,Ipswich Town,GB2,2017
+466,Preston North End,GB2,2017
+350,Sheffield United,GB2,2017
+349,Barnsley FC,GB2,2017
+1028,Millwall FC,GB2,2017
+2963,Burton Albion,GB2,2017
+7,Al Ahly FC,EGY1,2017
+664,Zamalek SC,EGY1,2017
+3595,Ismaily SC,EGY1,2017
+22702,Masr El Makasa,EGY1,2017
+9094,El Masry SC,EGY1,2017
+23387,Smouha SC,EGY1,2017
+3963,Ittihad Alexandria SC,EGY1,2017
+18234,Wadi Degla FC,EGY1,2017
+10957,Petrojet,EGY1,2017
+9218,Enppi SC,EGY1,2017
+3369,El Mokawloon SC,EGY1,2017
+9219,Tala'ea El Gaish,EGY1,2017
+23222,Entag El Harby,EGY1,2017
+23223,Tanta SC,EGY1,2017
+44664,Alassiouty Sport,EGY1,2017
+28571,El Raja Marsa Matruh,EGY1,2017
+22707,El Dakhlia SC,EGY1,2017
+23469,El Nasr,EGY1,2017
+131,FC Barcelona,ES1,2017
+418,Real Madrid,ES1,2017
+13,Atlético de Madrid,ES1,2017
+1049,Valencia CF,ES1,2017
+368,Sevilla FC,ES1,2017
+621,Athletic Bilbao,ES1,2017
+681,Real Sociedad,ES1,2017
+1050,Villarreal CF,ES1,2017
+940,Celta de Vigo,ES1,2017
+150,Real Betis Balompié,ES1,2017
+714,RCD Espanyol Barcelona,ES1,2017
+472,UD Las Palmas,ES1,2017
+12321,Girona FC,ES1,2017
+1108,Deportivo Alavés,ES1,2017
+897,Deportivo de La Coruña,ES1,2017
+3709,Getafe CF,ES1,2017
+3368,Levante UD,ES1,2017
+1533,SD Eibar,ES1,2017
+1244,CD Leganés,ES1,2017
+1084,Málaga CF,ES1,2017
+27,Bayern Munich,L1,2017
+16,Borussia Dortmund,L1,2017
+23826,RB Leipzig,L1,2017
+15,Bayer 04 Leverkusen,L1,2017
+33,FC Schalke 04,L1,2017
+533,TSG 1899 Hoffenheim,L1,2017
+18,Borussia Mönchengladbach,L1,2017
+82,VfL Wolfsburg,L1,2017
+79,VfB Stuttgart,L1,2017
+44,Hertha BSC,L1,2017
+24,Eintracht Frankfurt,L1,2017
+86,SV Werder Bremen,L1,2017
+60,SC Freiburg,L1,2017
+167,FC Augsburg,L1,2017
+39,1.FSV Mainz 05,L1,2017
+42,Hannover 96,L1,2017
+3,1.FC Köln,L1,2017
+41,Hamburger SV,L1,2017
+27,Bayern Munich,DFB,2017
+86,SV Werder Bremen,DFB,2017
+16,Borussia Dortmund,DFB,2017
+24,Eintracht Frankfurt,DFB,2017
+33,FC Schalke 04,DFB,2017
+131,FC Barcelona,CDR,2017
+621,Athletic Bilbao,CDR,2017
+418,Real Madrid,CDR,2017
+13,Atlético de Madrid,CDR,2017
+1049,Valencia CF,CDR,2017
+281,Manchester City,GB1,2018
+31,Liverpool FC,GB1,2018
+631,Chelsea FC,GB1,2018
+148,Tottenham Hotspur,GB1,2018
+985,Manchester United,GB1,2018
+11,Arsenal FC,GB1,2018
+29,Everton FC,GB1,2018
+1003,Leicester City,GB1,2018
+379,West Ham United,GB1,2018
+989,AFC Bournemouth,GB1,2018
+180,Southampton FC,GB1,2018
+543,Wolverhampton Wanderers,GB1,2018
+873,Crystal Palace,GB1,2018
+931,Fulham FC,GB1,2018
+762,Newcastle United,GB1,2018
+1010,Watford FC,GB1,2018
+1132,Burnley FC,GB1,2018
+1237,Brighton & Hove Albion,GB1,2018
+1110,Huddersfield Town,GB1,2018
+603,Cardiff City,GB1,2018
+405,Aston Villa,GB2,2018
+984,West Bromwich Albion,GB2,2018
+512,Stoke City,GB2,2018
+641,Middlesbrough FC,GB2,2018
+399,Leeds United,GB2,2018
+22,Derby County,GB2,2018
+2288,Swansea City,GB2,2018
+1123,Norwich City,GB2,2018
+703,Nottingham Forest,GB2,2018
+1148,Brentford FC,GB2,2018
+698,Bristol City,GB2,2018
+1032,Reading FC,GB2,2018
+350,Sheffield United,GB2,2018
+3008,Hull City,GB2,2018
+1035,Sheffield Wednesday,GB2,2018
+337,Birmingham City,GB2,2018
+1071,Wigan Athletic,GB2,2018
+1039,Queens Park Rangers,GB2,2018
+164,Blackburn Rovers,GB2,2018
+466,Preston North End,GB2,2018
+1028,Millwall FC,GB2,2018
+677,Ipswich Town,GB2,2018
+355,Bolton Wanderers,GB2,2018
+1194,Rotherham United,GB2,2018
+44664,Pyramids FC,EGY1,2018
+7,Al Ahly FC,EGY1,2018
+664,Zamalek SC,EGY1,2018
+22702,Masr El Makasa,EGY1,2018
+3595,Ismaily SC,EGY1,2018
+3963,Ittihad Alexandria SC,EGY1,2018
+23387,Smouha SC,EGY1,2018
+9094,El Masry SC,EGY1,2018
+9218,Enppi SC,EGY1,2018
+18234,Wadi Degla FC,EGY1,2018
+10957,Petrojet,EGY1,2018
+9219,Tala'ea El Gaish,EGY1,2018
+3369,El Mokawloon SC,EGY1,2018
+20572,El Gouna FC,EGY1,2018
+12093,Harras El Hodoud,EGY1,2018
+23222,Entag El Harby,EGY1,2018
+22707,El Dakhlia SC,EGY1,2018
+41759,Nogoom FC,EGY1,2018
+131,FC Barcelona,ES1,2018
+13,Atlético de Madrid,ES1,2018
+418,Real Madrid,ES1,2018
+1049,Valencia CF,ES1,2018
+368,Sevilla FC,ES1,2018
+681,Real Sociedad,ES1,2018
+150,Real Betis Balompié,ES1,2018
+621,Athletic Bilbao,ES1,2018
+940,Celta de Vigo,ES1,2018
+1050,Villarreal CF,ES1,2018
+714,RCD Espanyol Barcelona,ES1,2018
+3709,Getafe CF,ES1,2018
+1244,CD Leganés,ES1,2018
+1108,Deportivo Alavés,ES1,2018
+3368,Levante UD,ES1,2018
+12321,Girona FC,ES1,2018
+1533,SD Eibar,ES1,2018
+367,Rayo Vallecano,ES1,2018
+366,Real Valladolid CF,ES1,2018
+5358,SD Huesca,ES1,2018
+27,Bayern Munich,L1,2018
+16,Borussia Dortmund,L1,2018
+23826,RB Leipzig,L1,2018
+15,Bayer 04 Leverkusen,L1,2018
+533,TSG 1899 Hoffenheim,L1,2018
+24,Eintracht Frankfurt,L1,2018
+18,Borussia Mönchengladbach,L1,2018
+82,VfL Wolfsburg,L1,2018
+33,FC Schalke 04,L1,2018
+44,Hertha BSC,L1,2018
+86,SV Werder Bremen,L1,2018
+39,1.FSV Mainz 05,L1,2018
+79,VfB Stuttgart,L1,2018
+167,FC Augsburg,L1,2018
+60,SC Freiburg,L1,2018
+38,Fortuna Düsseldorf,L1,2018
+42,Hannover 96,L1,2018
+4,1.FC Nuremberg,L1,2018
+27,Bayern Munich,DFB,2018
+86,SV Werder Bremen,DFB,2018
+16,Borussia Dortmund,DFB,2018
+24,Eintracht Frankfurt,DFB,2018
+33,FC Schalke 04,DFB,2018
+131,FC Barcelona,CDR,2018
+621,Athletic Bilbao,CDR,2018
+418,Real Madrid,CDR,2018
+13,Atlético de Madrid,CDR,2018
+1049,Valencia CF,CDR,2018
+281,Manchester City,GB1,2019
+31,Liverpool FC,GB1,2019
+148,Tottenham Hotspur,GB1,2019
+631,Chelsea FC,GB1,2019
+985,Manchester United,GB1,2019
+11,Arsenal FC,GB1,2019
+29,Everton FC,GB1,2019
+1003,Leicester City,GB1,2019
+543,Wolverhampton Wanderers,GB1,2019
+379,West Ham United,GB1,2019
+989,AFC Bournemouth,GB1,2019
+762,Newcastle United,GB1,2019
+405,Aston Villa,GB1,2019
+180,Southampton FC,GB1,2019
+1237,Brighton & Hove Albion,GB1,2019
+1010,Watford FC,GB1,2019
+873,Crystal Palace,GB1,2019
+1132,Burnley FC,GB1,2019
+1123,Norwich City,GB1,2019
+350,Sheffield United,GB1,2019
+931,Fulham FC,GB2,2019
+399,Leeds United,GB2,2019
+984,West Bromwich Albion,GB2,2019
+1110,Huddersfield Town,GB2,2019
+698,Bristol City,GB2,2019
+512,Stoke City,GB2,2019
+1148,Brentford FC,GB2,2019
+703,Nottingham Forest,GB2,2019
+603,Cardiff City,GB2,2019
+2288,Swansea City,GB2,2019
+641,Middlesbrough FC,GB2,2019
+337,Birmingham City,GB2,2019
+22,Derby County,GB2,2019
+3008,Hull City,GB2,2019
+1032,Reading FC,GB2,2019
+1039,Queens Park Rangers,GB2,2019
+1035,Sheffield Wednesday,GB2,2019
+164,Blackburn Rovers,GB2,2019
+466,Preston North End,GB2,2019
+1071,Wigan Athletic,GB2,2019
+358,Charlton Athletic,GB2,2019
+1028,Millwall FC,GB2,2019
+1031,Luton Town,GB2,2019
+349,Barnsley FC,GB2,2019
+7,Al Ahly FC,EGY1,2019
+664,Zamalek SC,EGY1,2019
+44664,Pyramids FC,EGY1,2019
+9219,Tala'ea El Gaish,EGY1,2019
+3963,Ittihad Alexandria SC,EGY1,2019
+3595,Ismaily SC,EGY1,2019
+9094,El Masry SC,EGY1,2019
+9218,Enppi SC,EGY1,2019
+23387,Smouha SC,EGY1,2019
+3369,El Mokawloon SC,EGY1,2019
+22702,Masr El Makasa,EGY1,2019
+23222,Entag El Harby,EGY1,2019
+18234,Wadi Degla FC,EGY1,2019
+20572,El Gouna FC,EGY1,2019
+12093,Harras El Hodoud,EGY1,2019
+47010,FC Masr,EGY1,2019
+22507,Aswan SC,EGY1,2019
+23223,Tanta SC,EGY1,2019
+131,FC Barcelona,ES1,2019
+418,Real Madrid,ES1,2019
+13,Atlético de Madrid,ES1,2019
+1049,Valencia CF,ES1,2019
+681,Real Sociedad,ES1,2019
+368,Sevilla FC,ES1,2019
+150,Real Betis Balompié,ES1,2019
+621,Athletic Bilbao,ES1,2019
+1050,Villarreal CF,ES1,2019
+3709,Getafe CF,ES1,2019
+940,Celta de Vigo,ES1,2019
+714,RCD Espanyol Barcelona,ES1,2019
+1244,CD Leganés,ES1,2019
+1108,Deportivo Alavés,ES1,2019
+3368,Levante UD,ES1,2019
+366,Real Valladolid CF,ES1,2019
+237,RCD Mallorca,ES1,2019
+331,CA Osasuna,ES1,2019
+16795,Granada CF,ES1,2019
+1533,SD Eibar,ES1,2019
+27,Bayern Munich,L1,2019
+16,Borussia Dortmund,L1,2019
+23826,RB Leipzig,L1,2019
+15,Bayer 04 Leverkusen,L1,2019
+18,Borussia Mönchengladbach,L1,2019
+533,TSG 1899 Hoffenheim,L1,2019
+33,FC Schalke 04,L1,2019
+44,Hertha BSC,L1,2019
+24,Eintracht Frankfurt,L1,2019
+82,VfL Wolfsburg,L1,2019
+86,SV Werder Bremen,L1,2019
+60,SC Freiburg,L1,2019
+39,1.FSV Mainz 05,L1,2019
+167,FC Augsburg,L1,2019
+3,1.FC Köln,L1,2019
+38,Fortuna Düsseldorf,L1,2019
+89,1.FC Union Berlin,L1,2019
+127,SC Paderborn 07,L1,2019
+27,Bayern Munich,DFB,2019
+86,SV Werder Bremen,DFB,2019
+16,Borussia Dortmund,DFB,2019
+24,Eintracht Frankfurt,DFB,2019
+33,FC Schalke 04,DFB,2019
+131,FC Barcelona,CDR,2019
+621,Athletic Bilbao,CDR,2019
+418,Real Madrid,CDR,2019
+13,Atlético de Madrid,CDR,2019
+1049,Valencia CF,CDR,2019
+281,Manchester City,GB1,2020
+31,Liverpool FC,GB1,2020
+631,Chelsea FC,GB1,2020
+985,Manchester United,GB1,2020
+148,Tottenham Hotspur,GB1,2020
+11,Arsenal FC,GB1,2020
+29,Everton FC,GB1,2020
+1003,Leicester City,GB1,2020
+543,Wolverhampton Wanderers,GB1,2020
+405,Aston Villa,GB1,2020
+379,West Ham United,GB1,2020
+1237,Brighton & Hove Albion,GB1,2020
+180,Southampton FC,GB1,2020
+762,Newcastle United,GB1,2020
+931,Fulham FC,GB1,2020
+399,Leeds United,GB1,2020
+873,Crystal Palace,GB1,2020
+350,Sheffield United,GB1,2020
+984,West Bromwich Albion,GB1,2020
+1132,Burnley FC,GB1,2020
+1123,Norwich City,GB2,2020
+1148,Brentford FC,GB2,2020
+989,AFC Bournemouth,GB2,2020
+1010,Watford FC,GB2,2020
+2288,Swansea City,GB2,2020
+164,Blackburn Rovers,GB2,2020
+512,Stoke City,GB2,2020
+603,Cardiff City,GB2,2020
+1032,Reading FC,GB2,2020
+22,Derby County,GB2,2020
+641,Middlesbrough FC,GB2,2020
+698,Bristol City,GB2,2020
+703,Nottingham Forest,GB2,2020
+349,Barnsley FC,GB2,2020
+466,Preston North End,GB2,2020
+1110,Huddersfield Town,GB2,2020
+337,Birmingham City,GB2,2020
+1028,Millwall FC,GB2,2020
+1039,Queens Park Rangers,GB2,2020
+1035,Sheffield Wednesday,GB2,2020
+1031,Luton Town,GB2,2020
+990,Coventry City,GB2,2020
+1194,Rotherham United,GB2,2020
+2805,Wycombe Wanderers,GB2,2020
+7,Al Ahly FC,EGY1,2020
+664,Zamalek SC,EGY1,2020
+44664,Pyramids FC,EGY1,2020
+23387,Smouha SC,EGY1,2020
+3595,Ismaily SC,EGY1,2020
+9219,Tala'ea El Gaish,EGY1,2020
+9094,El Masry SC,EGY1,2020
+9218,Enppi SC,EGY1,2020
+3369,El Mokawloon SC,EGY1,2020
+3963,Ittihad Alexandria SC,EGY1,2020
+57439,Cleopatra FC,EGY1,2020
+18234,Wadi Degla FC,EGY1,2020
+22702,Masr El Makasa,EGY1,2020
+20572,El Gouna FC,EGY1,2020
+62448,Bank El Ahly,EGY1,2020
+23222,Entag El Harby,EGY1,2020
+22507,Aswan SC,EGY1,2020
+13446,Ghazl El Mahalla,EGY1,2020
+131,FC Barcelona,ES1,2020
+418,Real Madrid,ES1,2020
+13,Atlético de Madrid,ES1,2020
+368,Sevilla FC,ES1,2020
+681,Real Sociedad,ES1,2020
+1050,Villarreal CF,ES1,2020
+1049,Valencia CF,ES1,2020
+150,Real Betis Balompié,ES1,2020
+621,Athletic Bilbao,ES1,2020
+3709,Getafe CF,ES1,2020
+940,Celta de Vigo,ES1,2020
+16795,Granada CF,ES1,2020
+3368,Levante UD,ES1,2020
+331,CA Osasuna,ES1,2020
+1533,SD Eibar,ES1,2020
+1108,Deportivo Alavés,ES1,2020
+5358,SD Huesca,ES1,2020
+366,Real Valladolid CF,ES1,2020
+2687,Cádiz CF,ES1,2020
+1531,Elche CF,ES1,2020
+27,Bayern Munich,L1,2020
+16,Borussia Dortmund,L1,2020
+23826,RB Leipzig,L1,2020
+15,Bayer 04 Leverkusen,L1,2020
+18,Borussia Mönchengladbach,L1,2020
+24,Eintracht Frankfurt,L1,2020
+82,VfL Wolfsburg,L1,2020
+44,Hertha BSC,L1,2020
+533,TSG 1899 Hoffenheim,L1,2020
+79,VfB Stuttgart,L1,2020
+39,1.FSV Mainz 05,L1,2020
+60,SC Freiburg,L1,2020
+33,FC Schalke 04,L1,2020
+3,1.FC Köln,L1,2020
+86,SV Werder Bremen,L1,2020
+167,FC Augsburg,L1,2020
+89,1.FC Union Berlin,L1,2020
+10,Arminia Bielefeld,L1,2020
+27,Bayern Munich,DFB,2020
+86,SV Werder Bremen,DFB,2020
+16,Borussia Dortmund,DFB,2020
+24,Eintracht Frankfurt,DFB,2020
+33,FC Schalke 04,DFB,2020
+131,FC Barcelona,CDR,2020
+621,Athletic Bilbao,CDR,2020
+418,Real Madrid,CDR,2020
+13,Atlético de Madrid,CDR,2020
+1049,Valencia CF,CDR,2020
+281,Manchester City,GB1,2021
+31,Liverpool FC,GB1,2021
+631,Chelsea FC,GB1,2021
+985,Manchester United,GB1,2021
+148,Tottenham Hotspur,GB1,2021
+11,Arsenal FC,GB1,2021
+1003,Leicester City,GB1,2021
+405,Aston Villa,GB1,2021
+29,Everton FC,GB1,2021
+543,Wolverhampton Wanderers,GB1,2021
+379,West Ham United,GB1,2021
+1237,Brighton & Hove Albion,GB1,2021
+762,Newcastle United,GB1,2021
+399,Leeds United,GB1,2021
+180,Southampton FC,GB1,2021
+1148,Brentford FC,GB1,2021
+873,Crystal Palace,GB1,2021
+1123,Norwich City,GB1,2021
+1010,Watford FC,GB1,2021
+1132,Burnley FC,GB1,2021
+931,Fulham FC,GB2,2021
+989,AFC Bournemouth,GB2,2021
+350,Sheffield United,GB2,2021
+984,West Bromwich Albion,GB2,2021
+703,Nottingham Forest,GB2,2021
+512,Stoke City,GB2,2021
+641,Middlesbrough FC,GB2,2021
+2288,Swansea City,GB2,2021
+164,Blackburn Rovers,GB2,2021
+337,Birmingham City,GB2,2021
+466,Preston North End,GB2,2021
+603,Cardiff City,GB2,2021
+1032,Reading FC,GB2,2021
+1028,Millwall FC,GB2,2021
+1039,Queens Park Rangers,GB2,2021
+1110,Huddersfield Town,GB2,2021
+22,Derby County,GB2,2021
+3008,Hull City,GB2,2021
+698,Bristol City,GB2,2021
+990,Coventry City,GB2,2021
+1031,Luton Town,GB2,2021
+349,Barnsley FC,GB2,2021
+1181,Blackpool FC,GB2,2021
+1072,Peterborough United,GB2,2021
+7,Al Ahly FC,EGY1,2021
+664,Zamalek SC,EGY1,2021
+44664,Pyramids FC,EGY1,2021
+68770,Future FC,EGY1,2021
+9094,El Masry SC,EGY1,2021
+3595,Ismaily SC,EGY1,2021
+23387,Smouha SC,EGY1,2021
+3369,El Mokawloon SC,EGY1,2021
+62448,Bank El Ahly,EGY1,2021
+47058,Pharco FC,EGY1,2021
+9219,Tala'ea El Gaish,EGY1,2021
+3963,Ittihad Alexandria SC,EGY1,2021
+57439,Cleopatra FC,EGY1,2021
+9218,Enppi SC,EGY1,2021
+20572,El Gouna FC,EGY1,2021
+13446,Ghazl El Mahalla,EGY1,2021
+30122,Eastern Company SC,EGY1,2021
+22702,Masr El Makasa,EGY1,2021
+418,Real Madrid,ES1,2021
+131,FC Barcelona,ES1,2021
+13,Atlético de Madrid,ES1,2021
+1050,Villarreal CF,ES1,2021
+368,Sevilla FC,ES1,2021
+681,Real Sociedad,ES1,2021
+1049,Valencia CF,ES1,2021
+150,Real Betis Balompié,ES1,2021
+621,Athletic Bilbao,ES1,2021
+3709,Getafe CF,ES1,2021
+714,RCD Espanyol Barcelona,ES1,2021
+940,Celta de Vigo,ES1,2021
+331,CA Osasuna,ES1,2021
+16795,Granada CF,ES1,2021
+3368,Levante UD,ES1,2021
+237,RCD Mallorca,ES1,2021
+1531,Elche CF,ES1,2021
+2687,Cádiz CF,ES1,2021
+367,Rayo Vallecano,ES1,2021
+1108,Deportivo Alavés,ES1,2021
+27,Bayern Munich,L1,2021
+16,Borussia Dortmund,L1,2021
+23826,RB Leipzig,L1,2021
+15,Bayer 04 Leverkusen,L1,2021
+82,VfL Wolfsburg,L1,2021
+18,Borussia Mönchengladbach,L1,2021
+24,Eintracht Frankfurt,L1,2021
+533,TSG 1899 Hoffenheim,L1,2021
+60,SC Freiburg,L1,2021
+79,VfB Stuttgart,L1,2021
+44,Hertha BSC,L1,2021
+39,1.FSV Mainz 05,L1,2021
+89,1.FC Union Berlin,L1,2021
+3,1.FC Köln,L1,2021
+167,FC Augsburg,L1,2021
+10,Arminia Bielefeld,L1,2021
+80,VfL Bochum,L1,2021
+65,SpVgg Greuther Fürth,L1,2021
+27,Bayern Munich,DFB,2021
+86,SV Werder Bremen,DFB,2021
+16,Borussia Dortmund,DFB,2021
+24,Eintracht Frankfurt,DFB,2021
+33,FC Schalke 04,DFB,2021
+131,FC Barcelona,CDR,2021
+621,Athletic Bilbao,CDR,2021
+418,Real Madrid,CDR,2021
+13,Atlético de Madrid,CDR,2021
+1049,Valencia CF,CDR,2021
+281,Manchester City,GB1,2022
+11,Arsenal FC,GB1,2022
+631,Chelsea FC,GB1,2022
+985,Manchester United,GB1,2022
+31,Liverpool FC,GB1,2022
+148,Tottenham Hotspur,GB1,2022
+762,Newcastle United,GB1,2022
+1237,Brighton & Hove Albion,GB1,2022
+405,Aston Villa,GB1,2022
+543,Wolverhampton Wanderers,GB1,2022
+1003,Leicester City,GB1,2022
+379,West Ham United,GB1,2022
+180,Southampton FC,GB1,2022
+29,Everton FC,GB1,2022
+703,Nottingham Forest,GB1,2022
+1148,Brentford FC,GB1,2022
+399,Leeds United,GB1,2022
+873,Crystal Palace,GB1,2022
+931,Fulham FC,GB1,2022
+989,AFC Bournemouth,GB1,2022
+1132,Burnley FC,GB2,2022
+1010,Watford FC,GB2,2022
+1123,Norwich City,GB2,2022
+350,Sheffield United,GB2,2022
+641,Middlesbrough FC,GB2,2022
+289,Sunderland AFC,GB2,2022
+164,Blackburn Rovers,GB2,2022
+512,Stoke City,GB2,2022
+984,West Bromwich Albion,GB2,2022
+990,Coventry City,GB2,2022
+3008,Hull City,GB2,2022
+698,Bristol City,GB2,2022
+2288,Swansea City,GB2,2022
+337,Birmingham City,GB2,2022
+1039,Queens Park Rangers,GB2,2022
+466,Preston North End,GB2,2022
+603,Cardiff City,GB2,2022
+1031,Luton Town,GB2,2022
+1181,Blackpool FC,GB2,2022
+1028,Millwall FC,GB2,2022
+1032,Reading FC,GB2,2022
+1110,Huddersfield Town,GB2,2022
+1194,Rotherham United,GB2,2022
+1071,Wigan Athletic,GB2,2022
+7,Al Ahly FC,EGY1,2022
+664,Zamalek SC,EGY1,2022
+44664,Pyramids FC,EGY1,2022
+68770,Modern Future FC,EGY1,2022
+3963,Ittihad Alexandria SC,EGY1,2022
+57439,Cleopatra FC,EGY1,2022
+9094,El Masry SC,EGY1,2022
+62448,Bank El Ahly,EGY1,2022
+23387,Smouha SC,EGY1,2022
+47058,Pharco FC,EGY1,2022
+9218,Enppi SC,EGY1,2022
+3369,El Mokawloon SC,EGY1,2022
+3595,Ismaily SC,EGY1,2022
+9219,Tala'ea El Gaish,EGY1,2022
+13446,Ghazl El Mahalla,EGY1,2022
+22507,Aswan SC,EGY1,2022
+22707,El Dakhlia SC,EGY1,2022
+12093,Harras El Hodoud,EGY1,2022
+418,Real Madrid,ES1,2022
+131,FC Barcelona,ES1,2022
+13,Atlético de Madrid,ES1,2022
+681,Real Sociedad,ES1,2022
+1050,Villarreal CF,ES1,2022
+1049,Valencia CF,ES1,2022
+150,Real Betis Balompié,ES1,2022
+368,Sevilla FC,ES1,2022
+621,Athletic Bilbao,ES1,2022
+331,CA Osasuna,ES1,2022
+12321,Girona FC,ES1,2022
+940,Celta de Vigo,ES1,2022
+3709,Getafe CF,ES1,2022
+714,RCD Espanyol Barcelona,ES1,2022
+3302,UD Almería,ES1,2022
+237,RCD Mallorca,ES1,2022
+367,Rayo Vallecano,ES1,2022
+366,Real Valladolid CF,ES1,2022
+1531,Elche CF,ES1,2022
+2687,Cádiz CF,ES1,2022
+27,Bayern Munich,L1,2022
+16,Borussia Dortmund,L1,2022
+23826,RB Leipzig,L1,2022
+15,Bayer 04 Leverkusen,L1,2022
+24,Eintracht Frankfurt,L1,2022
+18,Borussia Mönchengladbach,L1,2022
+82,VfL Wolfsburg,L1,2022
+60,SC Freiburg,L1,2022
+533,TSG 1899 Hoffenheim,L1,2022
+89,1.FC Union Berlin,L1,2022
+79,VfB Stuttgart,L1,2022
+39,1.FSV Mainz 05,L1,2022
+167,FC Augsburg,L1,2022
+3,1.FC Köln,L1,2022
+44,Hertha BSC,L1,2022
+86,SV Werder Bremen,L1,2022
+33,FC Schalke 04,L1,2022
+80,VfL Bochum,L1,2022
+27,Bayern Munich,DFB,2022
+86,SV Werder Bremen,DFB,2022
+16,Borussia Dortmund,DFB,2022
+24,Eintracht Frankfurt,DFB,2022
+33,FC Schalke 04,DFB,2022
+131,FC Barcelona,CDR,2022
+621,Athletic Bilbao,CDR,2022
+418,Real Madrid,CDR,2022
+13,Atlético de Madrid,CDR,2022
+1049,Valencia CF,CDR,2022
+281,Manchester City,GB1,2023
+11,Arsenal FC,GB1,2023
+631,Chelsea FC,GB1,2023
+31,Liverpool FC,GB1,2023
+148,Tottenham Hotspur,GB1,2023
+985,Manchester United,GB1,2023
+405,Aston Villa,GB1,2023
+762,Newcastle United,GB1,2023
+1237,Brighton & Hove Albion,GB1,2023
+703,Nottingham Forest,GB1,2023
+379,West Ham United,GB1,2023
+873,Crystal Palace,GB1,2023
+543,Wolverhampton Wanderers,GB1,2023
+1148,Brentford FC,GB1,2023
+989,AFC Bournemouth,GB1,2023
+29,Everton FC,GB1,2023
+931,Fulham FC,GB1,2023
+1132,Burnley FC,GB1,2023
+350,Sheffield United,GB1,2023
+1031,Luton Town,GB1,2023
+180,Southampton FC,GB2,2023
+399,Leeds United,GB2,2023
+1003,Leicester City,GB2,2023
+3008,Hull City,GB2,2023
+641,Middlesbrough FC,GB2,2023
+289,Sunderland AFC,GB2,2023
+1123,Norwich City,GB2,2023
+164,Blackburn Rovers,GB2,2023
+990,Coventry City,GB2,2023
+2288,Swansea City,GB2,2023
+512,Stoke City,GB2,2023
+1010,Watford FC,GB2,2023
+677,Ipswich Town,GB2,2023
+984,West Bromwich Albion,GB2,2023
+603,Cardiff City,GB2,2023
+2262,Plymouth Argyle,GB2,2023
+337,Birmingham City,GB2,2023
+698,Bristol City,GB2,2023
+466,Preston North End,GB2,2023
+1028,Millwall FC,GB2,2023
+1039,Queens Park Rangers,GB2,2023
+1110,Huddersfield Town,GB2,2023
+1035,Sheffield Wednesday,GB2,2023
+1194,Rotherham United,GB2,2023
+7,Al Ahly FC,EGY1,2023
+44664,Pyramids FC,EGY1,2023
+664,Zamalek SC,EGY1,2023
+57439,Cleopatra FC,EGY1,2023
+9094,El Masry SC,EGY1,2023
+68770,Modern Future FC,EGY1,2023
+62448,Bank El Ahly,EGY1,2023
+47010,Zed FC,EGY1,2023
+3963,Ittihad Alexandria SC,EGY1,2023
+9219,Tala'ea El Gaish,EGY1,2023
+47058,Pharco FC,EGY1,2023
+3369,El Mokawloon SC,EGY1,2023
+23387,Smouha SC,EGY1,2023
+9218,Enppi SC,EGY1,2023
+3595,Ismaily SC,EGY1,2023
+9093,Baladiyat El Mahalla,EGY1,2023
+20572,El Gouna FC,EGY1,2023
+22707,El Dakhlia SC,EGY1,2023
+418,Real Madrid,ES1,2023
+131,FC Barcelona,ES1,2023
+681,Real Sociedad,ES1,2023
+13,Atlético de Madrid,ES1,2023
+12321,Girona FC,ES1,2023
+621,Athletic Bilbao,ES1,2023
+1050,Villarreal CF,ES1,2023
+1049,Valencia CF,ES1,2023
+368,Sevilla FC,ES1,2023
+150,Real Betis Balompié,ES1,2023
+940,Celta de Vigo,ES1,2023
+16795,Granada CF,ES1,2023
+3709,Getafe CF,ES1,2023
+1108,Deportivo Alavés,ES1,2023
+472,UD Las Palmas,ES1,2023
+331,CA Osasuna,ES1,2023
+3302,UD Almería,ES1,2023
+237,RCD Mallorca,ES1,2023
+367,Rayo Vallecano,ES1,2023
+2687,Cádiz CF,ES1,2023
+27,Bayern Munich,L1,2023
+15,Bayer 04 Leverkusen,L1,2023
+23826,RB Leipzig,L1,2023
+16,Borussia Dortmund,L1,2023
+79,VfB Stuttgart,L1,2023
+24,Eintracht Frankfurt,L1,2023
+82,VfL Wolfsburg,L1,2023
+60,SC Freiburg,L1,2023
+533,TSG 1899 Hoffenheim,L1,2023
+18,Borussia Mönchengladbach,L1,2023
+89,1.FC Union Berlin,L1,2023
+39,1.FSV Mainz 05,L1,2023
+167,FC Augsburg,L1,2023
+86,SV Werder Bremen,L1,2023
+3,1.FC Köln,L1,2023
+2036,1.FC Heidenheim 1846,L1,2023
+80,VfL Bochum,L1,2023
+105,SV Darmstadt 98,L1,2023
+27,Bayern Munich,DFB,2023
+86,SV Werder Bremen,DFB,2023
+16,Borussia Dortmund,DFB,2023
+24,Eintracht Frankfurt,DFB,2023
+33,FC Schalke 04,DFB,2023
+131,FC Barcelona,CDR,2023
+621,Athletic Bilbao,CDR,2023
+418,Real Madrid,CDR,2023
+13,Atlético de Madrid,CDR,2023
+1049,Valencia CF,CDR,2023
+281,Manchester City,GB1,2024
+631,Chelsea FC,GB1,2024
+11,Arsenal FC,GB1,2024
+31,Liverpool FC,GB1,2024
+985,Manchester United,GB1,2024
+148,Tottenham Hotspur,GB1,2024
+405,Aston Villa,GB1,2024
+762,Newcastle United,GB1,2024
+1237,Brighton & Hove Albion,GB1,2024
+873,Crystal Palace,GB1,2024
+989,AFC Bournemouth,GB1,2024
+703,Nottingham Forest,GB1,2024
+543,Wolverhampton Wanderers,GB1,2024
+1148,Brentford FC,GB1,2024
+379,West Ham United,GB1,2024
+29,Everton FC,GB1,2024
+931,Fulham FC,GB1,2024
+180,Southampton FC,GB1,2024
+677,Ipswich Town,GB1,2024
+1003,Leicester City,GB1,2024
+1132,Burnley FC,GB2,2024
+399,Leeds United,GB2,2024
+289,Sunderland AFC,GB2,2024
+350,Sheffield United,GB2,2024
+1123,Norwich City,GB2,2024
+641,Middlesbrough FC,GB2,2024
+990,Coventry City,GB2,2024
+984,West Bromwich Albion,GB2,2024
+1031,Luton Town,GB2,2024
+3008,Hull City,GB2,2024
+512,Stoke City,GB2,2024
+1010,Watford FC,GB2,2024
+164,Blackburn Rovers,GB2,2024
+698,Bristol City,GB2,2024
+603,Cardiff City,GB2,2024
+1039,Queens Park Rangers,GB2,2024
+1028,Millwall FC,GB2,2024
+2288,Swansea City,GB2,2024
+2262,Plymouth Argyle,GB2,2024
+466,Preston North End,GB2,2024
+1035,Sheffield Wednesday,GB2,2024
+22,Derby County,GB2,2024
+1020,Portsmouth FC,GB2,2024
+988,Oxford United,GB2,2024
+7,Al Ahly FC,EGY1,2024
+44664,Pyramids FC,EGY1,2024
+664,Zamalek SC,EGY1,2024
+57439,Cleopatra FC,EGY1,2024
+9094,El Masry SC,EGY1,2024
+62448,Bank El Ahly,EGY1,2024
+68770,Modern Sport Club,EGY1,2024
+47010,Zed FC,EGY1,2024
+23387,Smouha SC,EGY1,2024
+9218,Enppi SC,EGY1,2024
+3963,Ittihad Alexandria SC,EGY1,2024
+9219,Tala'ea El Gaish,EGY1,2024
+10957,Petrojet,EGY1,2024
+13446,Ghazl El Mahalla,EGY1,2024
+47058,Pharco FC,EGY1,2024
+12093,Harras El Hodoud,EGY1,2024
+20572,El Gouna FC,EGY1,2024
+3595,Ismaily SC,EGY1,2024
+418,Real Madrid,ES1,2024
+131,FC Barcelona,ES1,2024
+13,Atlético de Madrid,ES1,2024
+621,Athletic Bilbao,ES1,2024
+681,Real Sociedad,ES1,2024
+150,Real Betis Balompié,ES1,2024
+1050,Villarreal CF,ES1,2024
+1049,Valencia CF,ES1,2024
+368,Sevilla FC,ES1,2024
+12321,Girona FC,ES1,2024
+940,Celta de Vigo,ES1,2024
+472,UD Las Palmas,ES1,2024
+714,RCD Espanyol Barcelona,ES1,2024
+331,CA Osasuna,ES1,2024
+1108,Deportivo Alavés,ES1,2024
+3709,Getafe CF,ES1,2024
+237,RCD Mallorca,ES1,2024
+366,Real Valladolid CF,ES1,2024
+367,Rayo Vallecano,ES1,2024
+1244,CD Leganés,ES1,2024
+27,Bayern Munich,L1,2024
+15,Bayer 04 Leverkusen,L1,2024
+23826,RB Leipzig,L1,2024
+16,Borussia Dortmund,L1,2024
+24,Eintracht Frankfurt,L1,2024
+79,VfB Stuttgart,L1,2024
+82,VfL Wolfsburg,L1,2024
+18,Borussia Mönchengladbach,L1,2024
+533,TSG 1899 Hoffenheim,L1,2024
+60,SC Freiburg,L1,2024
+39,1.FSV Mainz 05,L1,2024
+167,FC Augsburg,L1,2024
+89,1.FC Union Berlin,L1,2024
+86,SV Werder Bremen,L1,2024
+2036,1.FC Heidenheim 1846,L1,2024
+35,FC St. Pauli,L1,2024
+80,VfL Bochum,L1,2024
+269,Holstein Kiel,L1,2024
+27,Bayern Munich,DFB,2024
+86,SV Werder Bremen,DFB,2024
+16,Borussia Dortmund,DFB,2024
+24,Eintracht Frankfurt,DFB,2024
+33,FC Schalke 04,DFB,2024
+131,FC Barcelona,CDR,2024
+621,Athletic Bilbao,CDR,2024
+418,Real Madrid,CDR,2024
+13,Atlético de Madrid,CDR,2024
+1049,Valencia CF,CDR,2024
+281,Manchester City,GB1,2025
+11,Arsenal FC,GB1,2025
+631,Chelsea FC,GB1,2025
+31,Liverpool FC,GB1,2025
+148,Tottenham Hotspur,GB1,2025
+985,Manchester United,GB1,2025
+762,Newcastle United,GB1,2025
+703,Nottingham Forest,GB1,2025
+405,Aston Villa,GB1,2025
+873,Crystal Palace,GB1,2025

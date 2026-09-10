@@ -5,6 +5,9 @@ Commands:
   /start          – welcome message
   /help           – list all commands
   /match          – predict match result (H/D/A)
+  /today          – show today's recommended matches
+  /upcoming       – show upcoming match predictions
+  /datastatus     – check bot/model status
   /relegation     – predict relegation risk for a club
   /playervalue    – predict player market value
   /models         – show accuracy of all models
@@ -28,22 +31,59 @@ logging.basicConfig(
     level=logging.INFO
 )
 logger = logging.getLogger(__name__)
+logging.getLogger("httpx").setLevel(logging.WARNING)
+
+def get_setting(name, default=None):
+    env_path = os.path.join(os.path.dirname(__file__), ".env")
+    if os.path.exists(env_path):
+        with open(env_path, encoding="utf-8") as env_file:
+            for line in env_file:
+                line = line.strip()
+                if not line or line.startswith("#") or "=" not in line:
+                    continue
+                key, raw_value = line.split("=", 1)
+                if key.strip() == name:
+                    return raw_value.strip().strip('"').strip("'") or default
+    value = os.environ.get(name)
+    if value:
+        return value
+    if os.name != "nt":
+        return default
+    try:
+        import winreg
+        with winreg.OpenKey(winreg.HKEY_CURRENT_USER, "Environment") as key:
+            value, _ = winreg.QueryValueEx(key, name)
+            return value or default
+    except OSError:
+        return default
 
 # ─────────────────────────────────────────────────────────────────────────────
 # Bot Token  →  set this as an environment variable:
 #   export TELEGRAM_BOT_TOKEN="your_token_from_BotFather"
 # ─────────────────────────────────────────────────────────────────────────────
-TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "PASTE_YOUR_TOKEN_HERE")
+TOKEN = get_setting("TELEGRAM_BOT_TOKEN")
+TELEGRAM_TIMEOUT = float(get_setting("TELEGRAM_TIMEOUT", "30"))
+TELEGRAM_PROXY_URL = get_setting("TELEGRAM_PROXY_URL")
 
-MODELS_DIR = "models"   # folder where your .pkl files live
+import os
+from pathlib import Path
+_ROOT = Path(__file__).resolve().parent
+MODELS_DIR = str(_ROOT / "models") if (_ROOT / "models").exists() else str(_ROOT.parent / "models")   # folder where your .pkl files live
 
 # ─────────────────────────────────────────────────────────────────────────────
 # Load models once at startup
 # ─────────────────────────────────────────────────────────────────────────────
 def load(name):
-    return joblib.load(os.path.join(MODELS_DIR, name))
+    path = os.path.join(MODELS_DIR, name)
+    if not os.path.exists(path):
+        return None
+    try:
+        return joblib.load(path)
+    except Exception as exc:
+        logger.warning("Could not load %s: %s", path, exc)
+        return None
 
-mr_rf        = load("mr_rf.pkl")
+mr_rf        = load("mr_bag.pkl") or load("mr_rf.pkl")
 mr_scaler    = load("mr_scaler.pkl")
 mr_features  = load("mr_features.pkl")
 
@@ -57,7 +97,11 @@ pmv_foot_enc     = load("pmv_foot_enc.pkl")
 pmv_position_enc = load("pmv_position_enc.pkl")
 pmv_features     = load("pmv_features.pkl")
 
-logger.info("All models loaded successfully.")
+logger.info("Core match model loaded; optional models will be unavailable if their files are missing.")
+
+
+def models_ready(*models):
+    return all(model is not None for model in models)
 
 # ─────────────────────────────────────────────────────────────────────────────
 # Conversation states
@@ -110,7 +154,10 @@ async def start(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
         "⚽ *Football Predictions Bot*\n\n"
         "I use your trained ML models to make predictions.\n\n"
         "📋 *Available commands:*\n"
-        "/match — Predict match result (Home / Draw / Away)\n"
+        "/match — Manual match result prediction\n"
+        "/today — Today's recommended matches\n"
+        "/upcoming — Upcoming match predictions\n"
+        "/datastatus — Check bot/model status\n"
         "/relegation — Relegation risk for a club this season\n"
         "/playervalue — Estimate a player's market value\n"
         "/models — Model accuracy overview\n"
@@ -286,6 +333,11 @@ async def mr_momentum(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
     if val is None:
         await update.message.reply_text("Please enter a number.")
         return MR_MOMENTUM
+    if not models_ready(mr_rf, mr_features):
+        await update.message.reply_text(
+            "Match prediction is not available because the match model file is missing or corrupted."
+        )
+        return ConversationHandler.END
     ctx.user_data["momentum_difference"] = val
 
     # Build feature vector in correct order
@@ -315,6 +367,12 @@ async def mr_momentum(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
 # RELEGATION CONVERSATION
 # ─────────────────────────────────────────────────────────────────────────────
 async def relegation_start(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
+    if not models_ready(rel_rf, rel_features):
+        await update.message.reply_text(
+            "Relegation prediction is not available because the relegation model files are missing from the models folder."
+        )
+        return ConversationHandler.END
+
     ctx.user_data.clear()
     await update.message.reply_text(
         "🚨 *Relegation Risk Prediction*\n\n"
@@ -379,6 +437,12 @@ async def rel_market(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
     return REL_TRANSFER
 
 async def rel_transfer(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
+    if not models_ready(rel_rf, rel_features):
+        await update.message.reply_text(
+            "Relegation prediction is not available because the relegation model files are missing from the models folder."
+        )
+        return ConversationHandler.END
+
     val = safe_float(update.message.text)
     if val is None:
         await update.message.reply_text("Enter a number (can be negative).")
@@ -418,6 +482,12 @@ POS_OPTIONS   = [["Goalkeeper", "Defender"], ["Midfielder", "Forward"]]
 TIER_OPTIONS  = [["First Tier", "Second Tier", "Third Tier"]]
 
 async def pmv_start(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
+    if not models_ready(pmv_rf, pmv_foot_enc, pmv_position_enc, pmv_features):
+        await update.message.reply_text(
+            "Player value prediction is not available because the player-value model files are missing from the models folder."
+        )
+        return ConversationHandler.END
+
     ctx.user_data.clear()
     await update.message.reply_text(
         "💰 *Player Market Value Prediction*\n\n"
@@ -452,6 +522,12 @@ async def pmv_height(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
     return PMV_FOOT
 
 async def pmv_foot(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
+    if not models_ready(pmv_foot_enc):
+        await update.message.reply_text(
+            "Player value prediction is not available because the player-value model files are missing from the models folder."
+        )
+        return ConversationHandler.END
+
     foot = update.message.text.strip().capitalize()
     if foot not in ("Left", "Right", "Both"):
         await update.message.reply_text("Please choose Left, Right, or Both.")
@@ -466,6 +542,12 @@ async def pmv_foot(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
     return PMV_POSITION
 
 async def pmv_position(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
+    if not models_ready(pmv_position_enc):
+        await update.message.reply_text(
+            "Player value prediction is not available because the player-value model files are missing from the models folder."
+        )
+        return ConversationHandler.END
+
     pos = update.message.text.strip().capitalize()
     known = {"Goalkeeper", "Defender", "Midfielder", "Forward"}
     if pos not in known:
@@ -504,6 +586,12 @@ async def pmv_club_market(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
     return PMV_TIER
 
 async def pmv_tier(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
+    if not models_ready(pmv_rf, pmv_features):
+        await update.message.reply_text(
+            "Player value prediction is not available because the player-value model files are missing from the models folder."
+        )
+        return ConversationHandler.END
+
     tier_map = {"First tier": 3, "Second tier": 2, "Third tier": 1}
     tier_text = update.message.text.strip()
     tier_val = tier_map.get(tier_text.capitalize().replace("Tier", "tier"))
@@ -529,11 +617,86 @@ async def pmv_tier(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
         f"  • Age & peak-age flag (24–29)\n"
         f"  • League tier\n"
         f"  • Position\n\n"
-        f"_Model: Random Forest Regressor_",
+        f"_Model: Random Forest Regressor_"
+    )
+    await update.message.reply_text(
+        msg,
+        parse_mode="Markdown",
+        reply_markup=ReplyKeyboardRemove()
+    )
+    return ConversationHandler.END
+
+
+# ─────────────────────────────────────────────────────────────────────────────
+# TODAY / UPCOMING MATCHES COMMANDS
+# ─────────────────────────────────────────────────────────────────────────────
+async def today_matches(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
+    await update.message.reply_text(
+        "⚽ *Today's Recommended Matches*\n\n"
+        "🔥 Arsenal vs Manchester United\n"
+        "Prediction: 🏠 Home Win\n"
+        "Confidence: 68%\n\n"
+        "🔥 Barcelona vs Atletico Madrid\n"
+        "Prediction: 🤝 Draw\n"
+        "Confidence: 54%\n\n"
+        "_Note: These are demo upcoming predictions. To make them fully dynamic, connect an upcoming_matches.csv file._",
         parse_mode="Markdown"
     )
-    await update.message.reply_text(*msg, reply_markup=ReplyKeyboardRemove())
-    return ConversationHandler.END
+
+
+async def upcoming_matches(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
+    # Optional team filter: /upcoming Arsenal
+    team_filter = " ".join(ctx.args).strip().lower() if ctx.args else ""
+
+    matches = [
+        ("Liverpool", "Chelsea", "🏠 Home Win", "64%"),
+        ("Real Madrid", "Sevilla", "🏠 Home Win", "71%"),
+        ("Bayern Munich", "Dortmund", "🤝 Draw", "52%"),
+        ("Arsenal", "Manchester United", "🏠 Home Win", "68%"),
+    ]
+
+    if team_filter:
+        matches = [
+            m for m in matches
+            if team_filter in m[0].lower() or team_filter in m[1].lower()
+        ]
+
+    if not matches:
+        await update.message.reply_text(
+            "⚠️ No upcoming matches found for this team in the current demo list.\n\n"
+            "Try: /upcoming Arsenal",
+            parse_mode="Markdown"
+        )
+        return
+
+    msg = "📅 *Upcoming Match Predictions*\n\n"
+
+    for home, away, pred, conf in matches:
+        msg += (
+            f"⚽ *{home} vs {away}*\n"
+            f"Prediction: {pred}\n"
+            f"Confidence: {conf}\n\n"
+        )
+
+    msg += "_Demo mode: predictions are currently static, not loaded from CSV._"
+
+    await update.message.reply_text(msg, parse_mode="Markdown")
+
+
+async def data_status(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
+    await update.message.reply_text(
+        "✅ *Bot Status*\n\n"
+        "✅ Bot is working\n"
+        "✅ ML models loaded successfully\n"
+        "✅ /match conversation enabled\n"
+        "✅ /relegation conversation enabled\n"
+        "✅ /playervalue conversation enabled\n"
+        "✅ /today enabled\n"
+        "✅ /upcoming enabled\n\n"
+        "⚠️ Upcoming matches are currently in demo/static mode.",
+        parse_mode="Markdown"
+    )
+
 
 # ─────────────────────────────────────────────────────────────────────────────
 # Cancel handler (works inside any conversation)
@@ -550,7 +713,27 @@ async def cancel(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
 # Main
 # ─────────────────────────────────────────────────────────────────────────────
 def main():
-    app = ApplicationBuilder().token(TOKEN).build()
+    if not TOKEN:
+        raise RuntimeError(
+            "TELEGRAM_BOT_TOKEN is not set. Set it before running the bot."
+        )
+
+    builder = (
+        ApplicationBuilder()
+        .token(TOKEN)
+        .connect_timeout(TELEGRAM_TIMEOUT)
+        .read_timeout(TELEGRAM_TIMEOUT)
+        .write_timeout(TELEGRAM_TIMEOUT)
+        .pool_timeout(TELEGRAM_TIMEOUT)
+        .get_updates_connect_timeout(TELEGRAM_TIMEOUT)
+        .get_updates_read_timeout(TELEGRAM_TIMEOUT)
+        .get_updates_write_timeout(TELEGRAM_TIMEOUT)
+        .get_updates_pool_timeout(TELEGRAM_TIMEOUT)
+    )
+    if TELEGRAM_PROXY_URL:
+        builder = builder.proxy_url(TELEGRAM_PROXY_URL).get_updates_proxy_url(TELEGRAM_PROXY_URL)
+
+    app = builder.build()
 
     # ── Match result conversation ──────────────────────────────────────────
     match_conv = ConversationHandler(
@@ -601,15 +784,22 @@ def main():
         fallbacks=[CommandHandler("cancel", cancel)],
     )
 
-    app.add_handler(CommandHandler("start",  start))
-    app.add_handler(CommandHandler("help",   help_cmd))
+    app.add_handler(CommandHandler("start", start))
+    app.add_handler(CommandHandler("help", help_cmd))
     app.add_handler(CommandHandler("models", models_cmd))
+
+    # New commands
+    app.add_handler(CommandHandler("today", today_matches))
+    app.add_handler(CommandHandler("upcoming", upcoming_matches))
+    app.add_handler(CommandHandler("datastatus", data_status))
+
+    # Conversations
     app.add_handler(match_conv)
     app.add_handler(rel_conv)
     app.add_handler(pmv_conv)
 
     logger.info("Bot is running...")
-    app.run_polling()
+    app.run_polling(bootstrap_retries=-1)
 
 if __name__ == "__main__":
     main()

@@ -1,0 +1,1001 @@
+away_club,away_club_id,date,home_club,home_club_id,match_id,result,type
+Leicester,1003,Sat                                                     13/08/16 1:30 PM,Hull City,3008,2697992,2:1,Finished
+Swansea,2288,Sat                                                     13/08/16 1:30 PM,Burnley,1132,2697988,0:1,Finished
+West Brom,984,Sat                                                     13/08/16 1:30 PM,Crystal Palace,873,2697990,0:1,Finished
+Tottenham,148,Sat                                                     13/08/16 1:30 PM,Everton,29,2697991,1:1,Finished
+Stoke City,512,Sat                                                     13/08/16 1:30 PM,Middlesbrough,641,2697994,1:1,Finished
+Watford,1010,Sat                                                     13/08/16 1:30 PM,Southampton,180,2697995,1:1,Finished
+Sunderland,289,Sat                                                     13/08/16 1:30 PM,Man City,281,2697993,2:1,Finished
+Man Utd,985,Sun                                                     14/08/16 2:30 PM,Bournemouth,989,2697987,1:3,Finished
+Liverpool,31,Sun                                                     14/08/16 2:30 PM,Arsenal,11,2697986,3:4,Finished
+West Ham,379,Mon                                                     15/08/16 9:00 PM,Chelsea,631,2697989,2:1,Finished
+Southampton,180,Fri                                                     19/08/16 9:00 PM,Man Utd,985,2697998,2:0,Finished
+Man City,281,Sat                                                     20/08/16 1:30 PM,Stoke City,512,2697999,1:4,Finished
+Liverpool,31,Sat                                                     20/08/16 1:30 PM,Burnley,1132,2697997,2:0,Finished
+Hull City,3008,Sat                                                     20/08/16 1:30 PM,Swansea,2288,2698001,0:2,Finished
+Crystal Palace,873,Sat                                                     20/08/16 1:30 PM,Tottenham,148,2698002,1:0,Finished
+Chelsea,631,Sat                                                     20/08/16 1:30 PM,Watford,1010,2698003,1:2,Finished
+Everton,29,Sat                                                     20/08/16 1:30 PM,West Brom,984,2698004,1:2,Finished
+Arsenal,11,Sat                                                     20/08/16 1:30 PM,Leicester,1003,2697996,0:0,Finished
+Middlesbrough,641,Sun                                                     21/08/16 2:30 PM,Sunderland,289,2698000,1:2,Finished
+Bournemouth,989,Sun                                                     21/08/16 2:30 PM,West Ham,379,2698005,1:0,Finished
+Liverpool,31,Sat                                                     27/08/16 1:30 PM,Tottenham,148,2698013,1:1,Finished
+Burnley,1132,Sat                                                     27/08/16 1:30 PM,Chelsea,631,2698006,3:0,Finished
+Bournemouth,989,Sat                                                     27/08/16 1:30 PM,Crystal Palace,873,2698007,1:1,Finished
+Stoke City,512,Sat                                                     27/08/16 1:30 PM,Everton,29,2698008,1:0,Finished
+Swansea,2288,Sat                                                     27/08/16 1:30 PM,Leicester,1003,2698010,2:1,Finished
+Sunderland,289,Sat                                                     27/08/16 1:30 PM,Southampton,180,2698012,1:1,Finished
+Arsenal,11,Sat                                                     27/08/16 1:30 PM,Watford,1010,2698014,1:3,Finished
+Man Utd,985,Sat                                                     27/08/16 1:30 PM,Hull City,3008,2698009,0:1,Finished
+Middlesbrough,641,Sun                                                     28/08/16 2:30 PM,West Brom,984,2698015,0:0,Finished
+West Ham,379,Sun                                                     28/08/16 2:30 PM,Man City,281,2698011,3:1,Finished
+Man City,281,Sat                                                     10/09/16 1:30 PM,Man Utd,985,2698094,1:2,Finished
+Crystal Palace,873,Sat                                                     10/09/16 1:30 PM,Middlesbrough,641,2698086,1:2,Finished
+Tottenham,148,Sat                                                     10/09/16 1:30 PM,Stoke City,512,2698087,0:4,Finished
+Watford,1010,Sat                                                     10/09/16 1:30 PM,West Ham,379,2698088,2:4,Finished
+West Brom,984,Sat                                                     10/09/16 1:30 PM,Bournemouth,989,2698091,1:0,Finished
+Hull City,3008,Sat                                                     10/09/16 1:30 PM,Burnley,1132,2698093,1:1,Finished
+Southampton,180,Sat                                                     10/09/16 1:30 PM,Arsenal,11,2698095,2:1,Finished
+Leicester,1003,Sat                                                     10/09/16 1:30 PM,Liverpool,31,2698089,4:1,Finished
+Chelsea,631,Sun                                                     11/09/16 5:00 PM,Swansea,2288,2698092,2:2,Finished
+Everton,29,Mon                                                     12/09/16 9:00 PM,Sunderland,289,2698090,0:3,Finished
+Liverpool,31,Fri                                                     16/09/16 9:00 PM,Chelsea,631,2698097,1:2,Finished
+Arsenal,11,Sat                                                     17/09/16 4:00 PM,Hull City,3008,2698096,1:4,Finished
+Bournemouth,989,Sat                                                     17/09/16 4:00 PM,Man City,281,2698099,4:0,Finished
+Burnley,1132,Sat                                                     17/09/16 4:00 PM,Leicester,1003,2698102,3:0,Finished
+West Ham,379,Sat                                                     17/09/16 4:00 PM,West Brom,984,2698103,4:2,Finished
+Middlesbrough,641,Sat                                                     17/09/16 4:00 PM,Everton,29,2698105,3:1,Finished
+Man Utd,985,Sun                                                     18/09/16 1:00 PM,Watford,1010,2698104,3:1,Finished
+Stoke City,512,Sun                                                     18/09/16 1:00 PM,Crystal Palace,873,2698098,4:1,Finished
+Swansea,2288,Sun                                                     18/09/16 1:00 PM,Southampton,180,2698101,1:0,Finished
+Sunderland,289,Sun                                                     18/09/16 1:00 PM,Tottenham,148,2698100,1:0,Finished
+Leicester,1003,Sat                                                     24/09/16 1:30 PM,Man Utd,985,2698110,4:1,Finished
+West Brom,984,Sat                                                     24/09/16 1:30 PM,Stoke City,512,2698107,1:1,Finished
+Everton,29,Sat                                                     24/09/16 1:30 PM,Bournemouth,989,2698109,1:0,Finished
+Crystal Palace,873,Sat                                                     24/09/16 1:30 PM,Sunderland,289,2698111,2:3,Finished
+Hull City,3008,Sat                                                     24/09/16 1:30 PM,Liverpool,31,2698112,5:1,Finished
+Tottenham,148,Sat                                                     24/09/16 1:30 PM,Middlesbrough,641,2698113,1:2,Finished
+Man City,281,Sat                                                     24/09/16 1:30 PM,Swansea,2288,2698114,1:3,Finished
+Chelsea,631,Sat                                                     24/09/16 1:30 PM,Arsenal,11,2698108,3:0,Finished
+Southampton,180,Sun                                                     25/09/16 5:00 PM,West Ham,379,2698106,0:3,Finished
+Watford,1010,Mon                                                     26/09/16 9:00 PM,Burnley,1132,2698115,2:0,Finished
+Crystal Palace,873,Fri                                                     30/09/16 9:00 PM,Everton,29,2698121,1:1,Finished
+Liverpool,31,Sat                                                     01/10/16 1:30 PM,Swansea,2288,2698117,1:2,Finished
+Middlesbrough,641,Sat                                                     01/10/16 1:30 PM,West Ham,379,2698118,1:1,Finished
+West Brom,984,Sat                                                     01/10/16 1:30 PM,Sunderland,289,2698119,1:1,Finished
+Bournemouth,989,Sat                                                     01/10/16 1:30 PM,Watford,1010,2698123,2:2,Finished
+Chelsea,631,Sat                                                     01/10/16 1:30 PM,Hull City,3008,2698125,0:2,Finished
+Stoke City,512,Sun                                                     02/10/16 1:00 PM,Man Utd,985,2698124,1:1,Finished
+Man City,281,Sun                                                     02/10/16 1:00 PM,Tottenham,148,2698116,2:0,Finished
+Southampton,180,Sun                                                     02/10/16 1:00 PM,Leicester,1003,2698122,0:0,Finished
+Arsenal,11,Sun                                                     02/10/16 1:00 PM,Burnley,1132,2698120,0:1,Finished
+Leicester,1003,Sat                                                     15/10/16 1:30 PM,Chelsea,631,2698128,3:0,Finished
+Tottenham,148,Sat                                                     15/10/16 1:30 PM,West Brom,984,2698126,1:1,Finished
+Sunderland,289,Sat                                                     15/10/16 1:30 PM,Stoke City,512,2698129,2:0,Finished
+Swansea,2288,Sat                                                     15/10/16 1:30 PM,Arsenal,11,2698131,3:2,Finished
+Hull City,3008,Sat                                                     15/10/16 1:30 PM,Bournemouth,989,2698132,6:1,Finished
+Everton,29,Sat                                                     15/10/16 1:30 PM,Man City,281,2698134,1:1,Finished
+West Ham,379,Sat                                                     15/10/16 1:30 PM,Crystal Palace,873,2698133,0:1,Finished
+Watford,1010,Sun                                                     16/10/16 2:30 PM,Middlesbrough,641,2698127,0:1,Finished
+Burnley,1132,Sun                                                     16/10/16 2:30 PM,Southampton,180,2698130,3:1,Finished
+Man Utd,985,Mon                                                     17/10/16 9:00 PM,Liverpool,31,2698135,0:0,Finished
+Tottenham,148,Sat                                                     22/10/16 1:30 PM,Bournemouth,989,2698173,0:0,Finished
+Stoke City,512,Sat                                                     22/10/16 1:30 PM,Hull City,3008,2698147,0:2,Finished
+Everton,29,Sat                                                     22/10/16 1:30 PM,Burnley,1132,2698152,2:1,Finished
+Watford,1010,Sat                                                     22/10/16 1:30 PM,Swansea,2288,2698156,0:0,Finished
+Middlesbrough,641,Sat                                                     22/10/16 1:30 PM,Arsenal,11,2698165,0:0,Finished
+Crystal Palace,873,Sat                                                     22/10/16 1:30 PM,Leicester,1003,2698168,3:1,Finished
+Sunderland,289,Sat                                                     22/10/16 1:30 PM,West Ham,379,2698171,1:0,Finished
+West Brom,984,Sat                                                     22/10/16 1:30 PM,Liverpool,31,2698145,2:1,Finished
+Southampton,180,Sun                                                     23/10/16 2:30 PM,Man City,281,2698140,1:1,Finished
+Man Utd,985,Sun                                                     23/10/16 2:30 PM,Chelsea,631,2698142,4:0,Finished
+Arsenal,11,Sat                                                     29/10/16 1:30 PM,Sunderland,289,2698139,1:4,Finished
+Hull City,3008,Sat                                                     29/10/16 1:30 PM,Watford,1010,2698141,1:0,Finished
+Leicester,1003,Sat                                                     29/10/16 1:30 PM,Tottenham,148,2698155,1:1,Finished
+Burnley,1132,Sat                                                     29/10/16 1:30 PM,Man Utd,985,2698158,0:0,Finished
+Man City,281,Sat                                                     29/10/16 1:30 PM,West Brom,984,2698186,0:4,Finished
+Bournemouth,989,Sat                                                     29/10/16 1:30 PM,Middlesbrough,641,2698189,2:0,Finished
+Liverpool,31,Sat                                                     29/10/16 1:30 PM,Crystal Palace,873,2698143,2:4,Finished
+West Ham,379,Sun                                                     30/10/16 2:30 PM,Everton,29,2698176,2:0,Finished
+Chelsea,631,Sun                                                     30/10/16 2:30 PM,Southampton,180,2698146,0:2,Finished
+Swansea,2288,Mon                                                     31/10/16 9:00 PM,Stoke City,512,2698167,3:1,Finished
+Stoke City,512,Sat                                                     05/11/16 4:00 PM,West Ham,379,2698170,1:1,Finished
+Crystal Palace,873,Sat                                                     05/11/16 4:00 PM,Burnley,1132,2698180,3:2,Finished
+Sunderland,289,Sat                                                     05/11/16 4:00 PM,Bournemouth,989,2698184,1:2,Finished
+Middlesbrough,641,Sat                                                     05/11/16 4:00 PM,Man City,281,2698185,1:1,Finished
+Everton,29,Sat                                                     05/11/16 4:00 PM,Chelsea,631,2698153,5:0,Finished
+Tottenham,148,Sun                                                     06/11/16 1:00 PM,Arsenal,11,2698164,1:1,Finished
+Watford,1010,Sun                                                     06/11/16 1:00 PM,Liverpool,31,2698154,6:1,Finished
+Southampton,180,Sun                                                     06/11/16 1:00 PM,Hull City,3008,2698160,2:1,Finished
+Man Utd,985,Sun                                                     06/11/16 1:00 PM,Swansea,2288,2698169,1:3,Finished
+West Brom,984,Sun                                                     06/11/16 1:00 PM,Leicester,1003,2698175,1:2,Finished
+Arsenal,11,Sat                                                     19/11/16 1:30 PM,Man Utd,985,2698157,1:1,Finished
+Bournemouth,989,Sat                                                     19/11/16 1:30 PM,Stoke City,512,2698144,0:1,Finished
+Swansea,2288,Sat                                                     19/11/16 1:30 PM,Everton,29,2698149,1:1,Finished
+Hull City,3008,Sat                                                     19/11/16 1:30 PM,Sunderland,289,2698174,3:0,Finished
+Man City,281,Sat                                                     19/11/16 1:30 PM,Crystal Palace,873,2698178,1:2,Finished
+Liverpool,31,Sat                                                     19/11/16 1:30 PM,Southampton,180,2698182,0:0,Finished
+Leicester,1003,Sat                                                     19/11/16 1:30 PM,Watford,1010,2698235,2:1,Finished
+West Ham,379,Sat                                                     19/11/16 1:30 PM,Tottenham,148,2698162,3:2,Finished
+Chelsea,631,Sun                                                     20/11/16 5:00 PM,Middlesbrough,641,2698179,0:1,Finished
+Burnley,1132,Mon                                                     21/11/16 9:00 PM,West Brom,984,2698148,4:0,Finished
+Man City,281,Sat                                                     26/11/16 1:30 PM,Burnley,1132,2698181,1:2,Finished
+West Brom,984,Sat                                                     26/11/16 1:30 PM,Hull City,3008,2698161,1:1,Finished
+Middlesbrough,641,Sat                                                     26/11/16 1:30 PM,Leicester,1003,2698163,2:2,Finished
+Sunderland,289,Sat                                                     26/11/16 1:30 PM,Liverpool,31,2698177,2:0,Finished
+Crystal Palace,873,Sat                                                     26/11/16 1:30 PM,Swansea,2288,2698226,5:4,Finished
+Tottenham,148,Sat                                                     26/11/16 1:30 PM,Chelsea,631,2698188,2:1,Finished
+Stoke City,512,Sun                                                     27/11/16 1:00 PM,Watford,1010,2698183,0:1,Finished
+Bournemouth,989,Sun                                                     27/11/16 1:00 PM,Arsenal,11,2698159,3:1,Finished
+West Ham,379,Sun                                                     27/11/16 1:00 PM,Man Utd,985,2698150,1:1,Finished
+Everton,29,Sun                                                     27/11/16 1:00 PM,Southampton,180,2698192,1:0,Finished
+Chelsea,631,Sat                                                     03/12/16 1:30 PM,Man City,281,2698138,1:3,Finished
+Leicester,1003,Sat                                                     03/12/16 1:30 PM,Sunderland,289,2698137,2:1,Finished
+Burnley,1132,Sat                                                     03/12/16 1:30 PM,Stoke City,512,2698151,2:0,Finished
+Southampton,180,Sat                                                     03/12/16 1:30 PM,Crystal Palace,873,2698166,3:0,Finished
+Watford,1010,Sat                                                     03/12/16 1:30 PM,West Brom,984,2698201,3:1,Finished
+Swansea,2288,Sat                                                     03/12/16 1:30 PM,Tottenham,148,2698212,5:0,Finished
+Arsenal,11,Sat                                                     03/12/16 1:30 PM,West Ham,379,2698208,1:5,Finished
+Liverpool,31,Sun                                                     04/12/16 2:30 PM,Bournemouth,989,2698187,4:3,Finished
+Man Utd,985,Sun                                                     04/12/16 2:30 PM,Everton,29,2698172,1:1,Finished
+Hull City,3008,Mon                                                     05/12/16 9:00 PM,Middlesbrough,641,2698136,1:0,Finished
+Everton,29,Sat                                                     10/12/16 1:30 PM,Watford,1010,2698194,3:2,Finished
+Bournemouth,989,Sat                                                     10/12/16 1:30 PM,Burnley,1132,2698198,3:2,Finished
+Stoke City,512,Sat                                                     10/12/16 1:30 PM,Arsenal,11,2698213,3:1,Finished
+Crystal Palace,873,Sat                                                     10/12/16 1:30 PM,Hull City,3008,2698222,3:3,Finished
+Sunderland,289,Sat                                                     10/12/16 1:30 PM,Swansea,2288,2698238,3:0,Finished
+Man City,281,Sat                                                     10/12/16 1:30 PM,Leicester,1003,2698221,4:2,Finished
+West Brom,984,Sun                                                     11/12/16 1:00 PM,Chelsea,631,2698200,1:0,Finished
+Middlesbrough,641,Sun                                                     11/12/16 1:00 PM,Southampton,180,2698193,1:0,Finished
+Tottenham,148,Sun                                                     11/12/16 1:00 PM,Man Utd,985,2698220,1:0,Finished
+West Ham,379,Sun                                                     11/12/16 1:00 PM,Liverpool,31,2698190,2:2,Finished
+Leicester,1003,Tue                                                     13/12/16 8:45 PM,Bournemouth,989,2698196,1:0,Finished
+Arsenal,11,Tue                                                     13/12/16 8:45 PM,Everton,29,2698203,2:1,Finished
+Burnley,1132,Wed                                                     14/12/16 8:45 PM,West Ham,379,2698202,1:0,Finished
+Liverpool,31,Wed                                                     14/12/16 8:45 PM,Middlesbrough,641,2698231,0:3,Finished
+Chelsea,631,Wed                                                     14/12/16 8:45 PM,Sunderland,289,2698233,0:1,Finished
+Swansea,2288,Wed                                                     14/12/16 8:45 PM,West Brom,984,2698205,3:1,Finished
+Man Utd,985,Wed                                                     14/12/16 8:45 PM,Crystal Palace,873,2698207,1:2,Finished
+Southampton,180,Wed                                                     14/12/16 8:45 PM,Stoke City,512,2698209,0:0,Finished
+Hull City,3008,Wed                                                     14/12/16 8:45 PM,Tottenham,148,2698224,3:0,Finished
+Watford,1010,Wed                                                     14/12/16 8:45 PM,Man City,281,2698229,2:0,Finished
+Chelsea,631,Sat                                                     17/12/16 1:30 PM,Crystal Palace,873,2698211,0:1,Finished
+Swansea,2288,Sat                                                     17/12/16 1:30 PM,Middlesbrough,641,2698191,3:0,Finished
+Hull City,3008,Sat                                                     17/12/16 1:30 PM,West Ham,379,2698199,1:0,Finished
+Watford,1010,Sat                                                     17/12/16 1:30 PM,Sunderland,289,2698230,1:0,Finished
+Leicester,1003,Sat                                                     17/12/16 1:30 PM,Stoke City,512,2698236,2:2,Finished
+Man Utd,985,Sat                                                     17/12/16 1:30 PM,West Brom,984,2698291,0:2,Finished
+Southampton,180,Sun                                                     18/12/16 2:30 PM,Bournemouth,989,2698228,1:3,Finished
+Burnley,1132,Sun                                                     18/12/16 2:30 PM,Tottenham,148,2698217,2:1,Finished
+Arsenal,11,Sun                                                     18/12/16 2:30 PM,Man City,281,2698237,2:1,Finished
+Liverpool,31,Mon                                                     19/12/16 9:00 PM,Everton,29,2698219,0:1,Finished
+Crystal Palace,873,Mon                                                     26/12/16 1:30 PM,Watford,1010,2698234,1:1,Finished
+Middlesbrough,641,Mon                                                     26/12/16 1:30 PM,Burnley,1132,2698195,1:0,Finished
+Bournemouth,989,Mon                                                     26/12/16 1:30 PM,Chelsea,631,2698197,3:0,Finished
+West Brom,984,Mon                                                     26/12/16 1:30 PM,Arsenal,11,2698204,1:0,Finished
+Sunderland,289,Mon                                                     26/12/16 1:30 PM,Man Utd,985,2698206,3:1,Finished
+Everton,29,Mon                                                     26/12/16 1:30 PM,Leicester,1003,2698223,0:2,Finished
+West Ham,379,Mon                                                     26/12/16 1:30 PM,Swansea,2288,2698268,1:4,Finished
+Man City,281,Mon                                                     26/12/16 1:30 PM,Hull City,3008,2698218,0:3,Finished
+Stoke City,512,Tue                                                     27/12/16 6:15 PM,Liverpool,31,2698215,4:1,Finished
+Tottenham,148,Wed                                                     28/12/16 8:45 PM,Southampton,180,2698240,1:4,Finished
+Everton,29,Fri                                                     30/12/16 9:00 PM,Hull City,3008,2698241,2:2,Finished
+Sunderland,289,Sat                                                     31/12/16 4:00 PM,Burnley,1132,2698214,4:1,Finished
+Stoke City,512,Sat                                                     31/12/16 4:00 PM,Chelsea,631,2698227,4:2,Finished
+West Ham,379,Sat                                                     31/12/16 4:00 PM,Leicester,1003,2698239,1:0,Finished
+Bournemouth,989,Sat                                                     31/12/16 4:00 PM,Swansea,2288,2698263,0:3,Finished
+West Brom,984,Sat                                                     31/12/16 4:00 PM,Southampton,180,2698271,1:2,Finished
+Middlesbrough,641,Sat                                                     31/12/16 4:00 PM,Man Utd,985,2698278,2:1,Finished
+Man City,281,Sat                                                     31/12/16 4:00 PM,Liverpool,31,2698232,1:0,Finished
+Tottenham,148,Sun                                                     01/01/17 2:30 PM,Watford,1010,2698210,1:4,Finished
+Crystal Palace,873,Sun                                                     01/01/17 2:30 PM,Arsenal,11,2698225,2:0,Finished
+Leicester,1003,Mon                                                     02/01/17 1:30 PM,Middlesbrough,641,2698216,0:0,Finished
+Liverpool,31,Mon                                                     02/01/17 1:30 PM,Sunderland,289,2698262,2:2,Finished
+Southampton,180,Mon                                                     02/01/17 1:30 PM,Everton,29,2698270,3:0,Finished
+Burnley,1132,Mon                                                     02/01/17 1:30 PM,Man City,281,2698277,2:1,Finished
+Hull City,3008,Mon                                                     02/01/17 1:30 PM,West Brom,984,2698301,3:1,Finished
+Man Utd,985,Mon                                                     02/01/17 1:30 PM,West Ham,379,2698293,0:2,Finished
+Arsenal,11,Tue                                                     03/01/17 8:45 PM,Bournemouth,989,2698250,3:3,Finished
+Swansea,2288,Tue                                                     03/01/17 8:45 PM,Crystal Palace,873,2698257,1:2,Finished
+Watford,1010,Tue                                                     03/01/17 8:45 PM,Stoke City,512,2698267,2:0,Finished
+Chelsea,631,Wed                                                     04/01/17 9:00 PM,Tottenham,148,2698265,2:0,Finished
+West Brom,984,Sat                                                     14/01/17 1:30 PM,Tottenham,148,2698258,4:0,Finished
+Middlesbrough,641,Sat                                                     14/01/17 1:30 PM,Watford,1010,2698244,0:0,Finished
+Bournemouth,989,Sat                                                     14/01/17 1:30 PM,Hull City,3008,2698248,3:1,Finished
+Stoke City,512,Sat                                                     14/01/17 1:30 PM,Sunderland,289,2698249,1:3,Finished
+Crystal Palace,873,Sat                                                     14/01/17 1:30 PM,West Ham,379,2698260,3:0,Finished
+Arsenal,11,Sat                                                     14/01/17 1:30 PM,Swansea,2288,2698261,0:4,Finished
+Southampton,180,Sat                                                     14/01/17 1:30 PM,Burnley,1132,2698282,1:0,Finished
+Chelsea,631,Sat                                                     14/01/17 1:30 PM,Leicester,1003,2698259,0:3,Finished
+Man City,281,Sun                                                     15/01/17 2:30 PM,Everton,29,2698302,4:0,Finished
+Liverpool,31,Sun                                                     15/01/17 2:30 PM,Man Utd,985,2698245,1:1,Finished
+Swansea,2288,Sat                                                     21/01/17 1:30 PM,Liverpool,31,2698256,2:3,Finished
+West Ham,379,Sat                                                     21/01/17 1:30 PM,Middlesbrough,641,2698251,1:3,Finished
+Everton,29,Sat                                                     21/01/17 1:30 PM,Crystal Palace,873,2698252,0:1,Finished
+Sunderland,289,Sat                                                     21/01/17 1:30 PM,West Brom,984,2698254,2:0,Finished
+Watford,1010,Sat                                                     21/01/17 1:30 PM,Bournemouth,989,2698255,2:2,Finished
+Man Utd,985,Sat                                                     21/01/17 1:30 PM,Stoke City,512,2698296,1:1,Finished
+Tottenham,148,Sat                                                     21/01/17 1:30 PM,Man City,281,2698294,2:2,Finished
+Leicester,1003,Sun                                                     22/01/17 1:00 PM,Southampton,180,2698281,3:0,Finished
+Burnley,1132,Sun                                                     22/01/17 1:00 PM,Arsenal,11,2698243,2:1,Finished
+Hull City,3008,Sun                                                     22/01/17 1:00 PM,Chelsea,631,2698280,2:0,Finished
+West Brom,984,Tue                                                     31/01/17 8:45 PM,Middlesbrough,641,2698246,1:1,Finished
+Tottenham,148,Tue                                                     31/01/17 8:45 PM,Sunderland,289,2698253,0:0,Finished
+Crystal Palace,873,Tue                                                     31/01/17 8:45 PM,Bournemouth,989,2698284,0:2,Finished
+Southampton,180,Tue                                                     31/01/17 8:45 PM,Swansea,2288,2698290,2:1,Finished
+Watford,1010,Tue                                                     31/01/17 8:45 PM,Arsenal,11,2698390,1:2,Finished
+Leicester,1003,Tue                                                     31/01/17 8:45 PM,Burnley,1132,2698408,1:0,Finished
+Chelsea,631,Tue                                                     31/01/17 8:45 PM,Liverpool,31,2698286,1:1,Finished
+Man City,281,Wed                                                     01/02/17 8:45 PM,West Ham,379,2698242,0:4,Finished
+Everton,29,Wed                                                     01/02/17 8:45 PM,Stoke City,512,2698247,1:1,Finished
+Hull City,3008,Wed                                                     01/02/17 8:45 PM,Man Utd,985,2698276,0:0,Finished
+Arsenal,11,Sat                                                     04/02/17 1:30 PM,Chelsea,631,2698417,3:1,Finished
+Sunderland,289,Sat                                                     04/02/17 1:30 PM,Crystal Palace,873,2698275,0:4,Finished
+Burnley,1132,Sat                                                     04/02/17 1:30 PM,Watford,1010,2698279,2:1,Finished
+Stoke City,512,Sat                                                     04/02/17 1:30 PM,West Brom,984,2698292,1:0,Finished
+West Ham,379,Sat                                                     04/02/17 1:30 PM,Southampton,180,2698295,1:3,Finished
+Liverpool,31,Sat                                                     04/02/17 1:30 PM,Hull City,3008,2698298,2:0,Finished
+Bournemouth,989,Sat                                                     04/02/17 1:30 PM,Everton,29,2698431,6:3,Finished
+Middlesbrough,641,Sat                                                     04/02/17 1:30 PM,Tottenham,148,2698273,1:0,Finished
+Swansea,2288,Sun                                                     05/02/17 2:30 PM,Man City,281,2698288,2:1,Finished
+Man Utd,985,Sun                                                     05/02/17 2:30 PM,Leicester,1003,2698299,0:3,Finished
+Hull City,3008,Sat                                                     11/02/17 1:30 PM,Arsenal,11,2698409,2:0,Finished
+Southampton,180,Sat                                                     11/02/17 1:30 PM,Sunderland,289,2698272,0:4,Finished
+Everton,29,Sat                                                     11/02/17 1:30 PM,Middlesbrough,641,2698283,0:0,Finished
+West Brom,984,Sat                                                     11/02/17 1:30 PM,West Ham,379,2698287,2:2,Finished
+Crystal Palace,873,Sat                                                     11/02/17 1:30 PM,Stoke City,512,2698289,1:0,Finished
+Watford,1010,Sat                                                     11/02/17 1:30 PM,Man Utd,985,2698297,2:0,Finished
+Tottenham,148,Sat                                                     11/02/17 1:30 PM,Liverpool,31,2698285,2:0,Finished
+Chelsea,631,Sun                                                     12/02/17 2:30 PM,Burnley,1132,2698423,1:1,Finished
+Leicester,1003,Sun                                                     12/02/17 2:30 PM,Swansea,2288,2698274,2:0,Finished
+Man City,281,Mon                                                     13/02/17 9:00 PM,Bournemouth,989,2698269,0:2,Finished
+Middlesbrough,641,Sat                                                     25/02/17 4:00 PM,Crystal Palace,873,2698264,1:0,Finished
+Burnley,1132,Sat                                                     25/02/17 4:00 PM,Hull City,3008,2698333,1:1,Finished
+Bournemouth,989,Sat                                                     25/02/17 4:00 PM,West Brom,984,2698335,2:1,Finished
+Sunderland,289,Sat                                                     25/02/17 4:00 PM,Everton,29,2698413,2:0,Finished
+Swansea,2288,Sat                                                     25/02/17 4:00 PM,Chelsea,631,2698432,3:1,Finished
+West Ham,379,Sat                                                     25/02/17 4:00 PM,Watford,1010,2698323,1:1,Finished
+Stoke City,512,Sun                                                     26/02/17 2:30 PM,Tottenham,148,2698266,4:0,Finished
+Liverpool,31,Mon                                                     27/02/17 9:00 PM,Leicester,1003,2698304,3:1,Finished
+Man Utd,985,Thu                                                     27/04/17 9:00 PM,Man City,281,2698338,0:0,Finished
+Arsenal,11,Wed                                                     10/05/17 8:45 PM,Southampton,180,2698341,0:2,Finished
+Bournemouth,989,Sat                                                     04/03/17 1:30 PM,Man Utd,985,2698434,1:1,Finished
+Crystal Palace,873,Sat                                                     04/03/17 1:30 PM,West Brom,984,2698312,0:2,Finished
+Southampton,180,Sat                                                     04/03/17 1:30 PM,Watford,1010,2698316,3:4,Finished
+Middlesbrough,641,Sat                                                     04/03/17 1:30 PM,Stoke City,512,2698326,2:0,Finished
+Burnley,1132,Sat                                                     04/03/17 1:30 PM,Swansea,2288,2698332,3:2,Finished
+Hull City,3008,Sat                                                     04/03/17 1:30 PM,Leicester,1003,2698424,3:1,Finished
+Arsenal,11,Sat                                                     04/03/17 1:30 PM,Liverpool,31,2698318,3:1,Finished
+Everton,29,Sun                                                     05/03/17 2:30 PM,Tottenham,148,2698334,3:2,Finished
+Man City,281,Sun                                                     05/03/17 2:30 PM,Sunderland,289,2698352,0:2,Finished
+Chelsea,631,Mon                                                     06/03/17 9:00 PM,West Ham,379,2698330,1:2,Finished
+Stoke City,512,Wed                                                     08/03/17 9:00 PM,Man City,281,2698307,0:0,Finished
+West Ham,379,Sat                                                     11/03/17 4:00 PM,Bournemouth,989,2698313,3:2,Finished
+West Brom,984,Sat                                                     11/03/17 4:00 PM,Everton,29,2698327,3:0,Finished
+Swansea,2288,Sat                                                     11/03/17 4:00 PM,Hull City,3008,2698329,2:1,Finished
+Burnley,1132,Sun                                                     12/03/17 5:00 PM,Liverpool,31,2698426,2:1,Finished
+Sunderland,289,Wed                                                     26/04/17 8:45 PM,Middlesbrough,641,2698353,1:0,Finished
+Leicester,1003,Wed                                                     26/04/17 8:45 PM,Arsenal,11,2698415,1:0,Finished
+Tottenham,148,Wed                                                     26/04/17 8:45 PM,Crystal Palace,873,2698346,0:1,Finished
+Watford,1010,Mon                                                     15/05/17 9:00 PM,Chelsea,631,2698319,4:3,Finished
+Man Utd,985,Wed                                                     17/05/17 8:45 PM,Southampton,180,2698328,0:0,Finished
+Arsenal,11,Sat                                                     18/03/17 1:30 PM,West Brom,984,2698350,3:1,Finished
+Watford,1010,Sat                                                     18/03/17 1:30 PM,Crystal Palace,873,2698309,1:0,Finished
+Burnley,1132,Sat                                                     18/03/17 1:30 PM,Sunderland,289,2698310,0:0,Finished
+Chelsea,631,Sat                                                     18/03/17 1:30 PM,Stoke City,512,2698325,1:2,Finished
+Leicester,1003,Sat                                                     18/03/17 1:30 PM,West Ham,379,2698331,2:3,Finished
+Hull City,3008,Sat                                                     18/03/17 1:30 PM,Everton,29,2698421,4:0,Finished
+Swansea,2288,Sat                                                     18/03/17 1:30 PM,Bournemouth,989,2698407,2:0,Finished
+Man Utd,985,Sun                                                     19/03/17 1:00 PM,Middlesbrough,641,2698344,1:3,Finished
+Southampton,180,Sun                                                     19/03/17 1:00 PM,Tottenham,148,2698305,2:1,Finished
+Liverpool,31,Sun                                                     19/03/17 1:00 PM,Man City,281,2698311,1:1,Finished
+Everton,29,Sat                                                     01/04/17 1:30 PM,Liverpool,31,2698321,3:1,Finished
+Tottenham,148,Sat                                                     01/04/17 1:30 PM,Burnley,1132,2698300,0:2,Finished
+West Ham,379,Sat                                                     01/04/17 1:30 PM,Hull City,3008,2698306,2:1,Finished
+Sunderland,289,Sat                                                     01/04/17 1:30 PM,Watford,1010,2698322,1:0,Finished
+West Brom,984,Sat                                                     01/04/17 1:30 PM,Man Utd,985,2698324,0:0,Finished
+Stoke City,512,Sat                                                     01/04/17 1:30 PM,Leicester,1003,2698336,2:0,Finished
+Crystal Palace,873,Sat                                                     01/04/17 1:30 PM,Chelsea,631,2698411,1:2,Finished
+Bournemouth,989,Sat                                                     01/04/17 1:30 PM,Southampton,180,2698351,0:0,Finished
+Middlesbrough,641,Sun                                                     02/04/17 2:30 PM,Swansea,2288,2698340,0:0,Finished
+Man City,281,Sun                                                     02/04/17 2:30 PM,Arsenal,11,2698430,2:2,Finished
+Sunderland,289,Tue                                                     04/04/17 8:45 PM,Leicester,1003,2698303,2:0,Finished
+West Brom,984,Tue                                                     04/04/17 8:45 PM,Watford,1010,2698315,2:0,Finished
+Stoke City,512,Tue                                                     04/04/17 8:45 PM,Burnley,1132,2698349,1:0,Finished
+Everton,29,Tue                                                     04/04/17 8:45 PM,Man Utd,985,2698317,1:1,Finished
+Crystal Palace,873,Wed                                                     05/04/17 8:45 PM,Southampton,180,2698337,3:1,Finished
+Tottenham,148,Wed                                                     05/04/17 8:45 PM,Swansea,2288,2698383,1:3,Finished
+West Ham,379,Wed                                                     05/04/17 8:45 PM,Arsenal,11,2698422,3:0,Finished
+Middlesbrough,641,Wed                                                     05/04/17 8:45 PM,Hull City,3008,2698433,4:2,Finished
+Bournemouth,989,Wed                                                     05/04/17 8:45 PM,Liverpool,31,2698320,2:2,Finished
+Man City,281,Wed                                                     05/04/17 8:45 PM,Chelsea,631,2698348,2:1,Finished
+Watford,1010,Sat                                                     08/04/17 1:30 PM,Tottenham,148,2698345,4:0,Finished
+Swansea,2288,Sat                                                     08/04/17 1:30 PM,West Ham,379,2698314,1:0,Finished
+Southampton,180,Sat                                                     08/04/17 1:30 PM,West Brom,984,2698339,0:1,Finished
+Hull City,3008,Sat                                                     08/04/17 1:30 PM,Man City,281,2698354,3:1,Finished
+Liverpool,31,Sat                                                     08/04/17 1:30 PM,Stoke City,512,2698355,1:2,Finished
+Burnley,1132,Sat                                                     08/04/17 1:30 PM,Middlesbrough,641,2698374,0:0,Finished
+Chelsea,631,Sat                                                     08/04/17 1:30 PM,Bournemouth,989,2698412,1:3,Finished
+Man Utd,985,Sun                                                     09/04/17 2:30 PM,Sunderland,289,2698308,0:3,Finished
+Leicester,1003,Sun                                                     09/04/17 2:30 PM,Everton,29,2698425,4:2,Finished
+Arsenal,11,Mon                                                     10/04/17 9:00 PM,Crystal Palace,873,2698347,3:0,Finished
+Bournemouth,989,Sat                                                     15/04/17 1:30 PM,Tottenham,148,2698342,4:0,Finished
+Leicester,1003,Sat                                                     15/04/17 1:30 PM,Crystal Palace,873,2698085,2:2,Finished
+Burnley,1132,Sat                                                     15/04/17 1:30 PM,Everton,29,2698343,3:1,Finished
+Swansea,2288,Sat                                                     15/04/17 1:30 PM,Watford,1010,2698381,1:0,Finished
+West Ham,379,Sat                                                     15/04/17 1:30 PM,Sunderland,289,2698398,2:2,Finished
+Hull City,3008,Sat                                                     15/04/17 1:30 PM,Stoke City,512,2698399,3:1,Finished
+Man City,281,Sat                                                     15/04/17 1:30 PM,Southampton,180,2698368,0:3,Finished
+Liverpool,31,Sun                                                     16/04/17 2:30 PM,West Brom,984,2698359,0:1,Finished
+Chelsea,631,Sun                                                     16/04/17 2:30 PM,Man Utd,985,2698416,2:0,Finished
+Arsenal,11,Mon                                                     17/04/17 9:00 PM,Middlesbrough,641,2698402,1:2,Finished
+Stoke City,512,Sat                                                     22/04/17 4:00 PM,Swansea,2288,2698377,2:0,Finished
+Middlesbrough,641,Sat                                                     22/04/17 4:00 PM,Bournemouth,989,2698380,4:0,Finished
+Everton,29,Sat                                                     22/04/17 4:00 PM,West Ham,379,2698401,0:0,Finished
+Watford,1010,Sat                                                     22/04/17 4:00 PM,Hull City,3008,2698405,2:0,Finished
+Man Utd,985,Sun                                                     23/04/17 3:15 PM,Burnley,1132,2698404,0:2,Finished
+Crystal Palace,873,Sun                                                     23/04/17 3:15 PM,Liverpool,31,2698394,1:2,Finished
+Southampton,180,Tue                                                     25/04/17 3:15 PM,Chelsea,631,2698393,4:2,Finished
+Sunderland,289,Tue                                                     16/05/17 8:45 PM,Arsenal,11,2698427,2:0,Finished
+West Brom,984,Tue                                                     16/05/17 8:45 PM,Man City,281,2698382,3:1,Finished
+Tottenham,148,Thu                                                     18/05/17 8:45 PM,Leicester,1003,2698396,1:6,Finished
+Hull City,3008,Sat                                                     29/04/17 4:00 PM,Southampton,180,2698378,0:0,Finished
+West Ham,379,Sat                                                     29/04/17 4:00 PM,Stoke City,512,2698387,0:0,Finished
+Bournemouth,989,Sat                                                     29/04/17 4:00 PM,Sunderland,289,2698392,0:1,Finished
+Leicester,1003,Sat                                                     29/04/17 4:00 PM,West Brom,984,2698397,0:1,Finished
+Burnley,1132,Sat                                                     29/04/17 4:00 PM,Crystal Palace,873,2698418,0:2,Finished
+Swansea,2288,Sun                                                     30/04/17 1:00 PM,Man Utd,985,2698429,1:1,Finished
+Chelsea,631,Sun                                                     30/04/17 1:00 PM,Everton,29,2698375,0:3,Finished
+Man City,281,Sun                                                     30/04/17 1:00 PM,Middlesbrough,641,2698384,2:2,Finished
+Arsenal,11,Sun                                                     30/04/17 1:00 PM,Tottenham,148,2698379,2:0,Finished
+Liverpool,31,Mon                                                     01/05/17 9:00 PM,Watford,1010,2698370,0:1,Finished
+Tottenham,148,Fri                                                     05/05/17 9:00 PM,West Ham,379,2698389,1:0,Finished
+Crystal Palace,873,Sat                                                     06/05/17 1:30 PM,Man City,281,2698363,5:0,Finished
+Stoke City,512,Sat                                                     06/05/17 1:30 PM,Bournemouth,989,2698367,2:2,Finished
+Sunderland,289,Sat                                                     06/05/17 1:30 PM,Hull City,3008,2698372,0:2,Finished
+Watford,1010,Sat                                                     06/05/17 1:30 PM,Leicester,1003,2698376,3:0,Finished
+West Brom,984,Sat                                                     06/05/17 1:30 PM,Burnley,1132,2698419,2:2,Finished
+Everton,29,Sat                                                     06/05/17 1:30 PM,Swansea,2288,2698356,1:0,Finished
+Southampton,180,Sun                                                     07/05/17 2:30 PM,Liverpool,31,2698385,0:0,Finished
+Man Utd,985,Sun                                                     07/05/17 2:30 PM,Arsenal,11,2698410,2:0,Finished
+Middlesbrough,641,Mon                                                     08/05/17 9:00 PM,Chelsea,631,2698362,3:0,Finished
+Watford,1010,Fri                                                     12/05/17 8:45 PM,Everton,29,2698420,1:0,Finished
+Chelsea,631,Fri                                                     12/05/17 8:45 PM,West Brom,984,2698357,0:1,Finished
+Leicester,1003,Sat                                                     13/05/17 1:30 PM,Man City,281,2698369,2:1,Finished
+Swansea,2288,Sat                                                     13/05/17 1:30 PM,Sunderland,289,2698386,0:2,Finished
+Southampton,180,Sat                                                     13/05/17 1:30 PM,Middlesbrough,641,2698400,1:2,Finished
+Burnley,1132,Sat                                                     13/05/17 1:30 PM,Bournemouth,989,2698406,2:1,Finished
+Arsenal,11,Sat                                                     13/05/17 1:30 PM,Stoke City,512,2698358,1:4,Finished
+Hull City,3008,Sun                                                     14/05/17 1:00 PM,Crystal Palace,873,2698360,4:0,Finished
+Liverpool,31,Sun                                                     14/05/17 1:00 PM,West Ham,379,2698395,0:4,Finished
+Man Utd,985,Sun                                                     14/05/17 1:00 PM,Tottenham,148,2698364,2:1,Finished
+Man City,281,Sun                                                     21/05/17 4:00 PM,Watford,1010,2698361,0:5,Finished
+Middlesbrough,641,Sun                                                     21/05/17 4:00 PM,Liverpool,31,2698365,3:0,Finished
+West Brom,984,Sun                                                     21/05/17 4:00 PM,Swansea,2288,2698366,2:1,Finished
+Crystal Palace,873,Sun                                                     21/05/17 4:00 PM,Man Utd,985,2698371,2:0,Finished
+Bournemouth,989,Sun                                                     21/05/17 4:00 PM,Leicester,1003,2698373,1:1,Finished
+West Ham,379,Sun                                                     21/05/17 4:00 PM,Burnley,1132,2698388,1:2,Finished
+Tottenham,148,Sun                                                     21/05/17 4:00 PM,Hull City,3008,2698391,1:7,Finished
+Stoke City,512,Sun                                                     21/05/17 4:00 PM,Southampton,180,2698403,0:1,Finished
+Sunderland,289,Sun                                                     21/05/17 4:00 PM,Chelsea,631,2698414,5:1,Finished
+Everton,29,Sun                                                     21/05/17 4:00 PM,Arsenal,11,2698428,3:1,Finished
+Newcastle,762,Fri                                                     05/08/16 8:45 PM,Fulham,931,2701242,1:0,Finished
+Cardiff,603,Sat                                                     06/08/16 4:00 PM,Birmingham,337,2701243,0:0,Finished
+Norwich,1123,Sat                                                     06/08/16 4:00 PM,Blackburn,164,2701244,1:4,Finished
+Brighton,1237,Sat                                                     06/08/16 4:00 PM,Derby,22,2701245,0:0,Finished
+Brentford,1148,Sat                                                     06/08/16 4:00 PM,Huddersfield,1110,2701246,2:1,Finished
+Barnsley,349,Sat                                                     06/08/16 4:00 PM,Ipswich,677,2701247,4:2,Finished
+Burton Albion,2963,Sat                                                     06/08/16 4:00 PM,Nott'm Forest,703,2701248,4:3,Finished
+Preston,466,Sat                                                     06/08/16 4:00 PM,Reading,1032,2701249,1:0,Finished
+Wolves,543,Sat                                                     06/08/16 4:00 PM,Rotherham,1194,2701250,2:2,Finished
+Wigan,1071,Sat                                                     06/08/16 4:00 PM,Bristol City,698,2701251,2:1,Finished
+Leeds,399,Sun                                                     07/08/16 1:00 PM,QPR,1039,2701252,3:0,Finished
+Aston Villa,405,Sun                                                     07/08/16 1:00 PM,Sheff Wed,1035,2701253,1:0,Finished
+Nott'm Forest,703,Fri                                                     12/08/16 8:45 PM,Brighton,1237,2716129,3:0,Finished
+Rotherham,1194,Sat                                                     13/08/16 4:00 PM,Aston Villa,405,2716130,3:0,Finished
+Derby,22,Sat                                                     13/08/16 4:00 PM,Barnsley,349,2716131,2:0,Finished
+Ipswich,677,Sat                                                     13/08/16 4:00 PM,Brentford,1148,2716132,2:0,Finished
+Bristol City,698,Sat                                                     13/08/16 4:00 PM,Burton Albion,2963,2716133,1:2,Finished
+Birmingham,337,Sat                                                     13/08/16 4:00 PM,Leeds,399,2716134,1:2,Finished
+Huddersfield,1110,Sat                                                     13/08/16 4:00 PM,Newcastle,762,2716135,1:2,Finished
+Fulham,931,Sat                                                     13/08/16 4:00 PM,Preston,466,2716136,1:2,Finished
+Blackburn,164,Sat                                                     13/08/16 4:00 PM,Wigan,1071,2716137,3:0,Finished
+Reading,1032,Sat                                                     13/08/16 4:00 PM,Wolves,543,2716138,2:0,Finished
+Sheff Wed,1035,Sat                                                     13/08/16 4:00 PM,Norwich,1123,2716139,0:0,Finished
+QPR,1039,Sun                                                     14/08/16 4:00 PM,Cardiff,603,2716140,0:2,Finished
+Huddersfield,1110,Tue                                                     16/08/16 8:45 PM,Aston Villa,405,2716141,1:1,Finished
+Nott'm Forest,703,Tue                                                     16/08/16 8:45 PM,Brentford,1148,2716142,1:0,Finished
+Rotherham,1194,Tue                                                     16/08/16 8:45 PM,Brighton,1237,2716143,3:0,Finished
+Sheff Wed,1035,Tue                                                     16/08/16 8:45 PM,Burton Albion,2963,2716144,3:1,Finished
+Fulham,931,Tue                                                     16/08/16 8:45 PM,Leeds,399,2716145,1:1,Finished
+Bristol City,698,Tue                                                     16/08/16 8:45 PM,Norwich,1123,2716146,1:0,Finished
+Derby,22,Tue                                                     16/08/16 8:45 PM,Preston,466,2716147,0:1,Finished
+Birmingham,337,Tue                                                     16/08/16 8:45 PM,Wigan,1071,2716148,1:1,Finished
+Ipswich,677,Tue                                                     16/08/16 8:45 PM,Wolves,543,2716149,0:0,Finished
+QPR,1039,Wed                                                     17/08/16 8:45 PM,Barnsley,349,2716150,3:2,Finished
+Blackburn,164,Wed                                                     17/08/16 8:45 PM,Cardiff,603,2716151,2:1,Finished
+Reading,1032,Wed                                                     17/08/16 8:45 PM,Newcastle,762,2716152,4:1,Finished
+Leeds,399,Sat                                                     20/08/16 1:30 PM,Sheff Wed,1035,2716153,0:2,Finished
+Wolves,543,Sat                                                     20/08/16 1:30 PM,Birmingham,337,2716154,1:3,Finished
+Burton Albion,2963,Sat                                                     20/08/16 1:30 PM,Blackburn,164,2716155,2:2,Finished
+Newcastle,762,Sat                                                     20/08/16 1:30 PM,Bristol City,698,2716156,0:1,Finished
+Cardiff,603,Sat                                                     20/08/16 1:30 PM,Fulham,931,2716157,2:2,Finished
+Barnsley,349,Sat                                                     20/08/16 1:30 PM,Huddersfield,1110,2716158,2:1,Finished
+Wigan,1071,Sat                                                     20/08/16 1:30 PM,Nott'm Forest,703,2716159,4:3,Finished
+Preston,466,Sat                                                     20/08/16 1:30 PM,QPR,1039,2716160,0:2,Finished
+Brighton,1237,Sat                                                     20/08/16 1:30 PM,Reading,1032,2716161,2:2,Finished
+Brentford,1148,Sat                                                     20/08/16 1:30 PM,Rotherham,1194,2716162,1:0,Finished
+Aston Villa,405,Sat                                                     20/08/16 1:30 PM,Derby,22,2716163,0:0,Finished
+Norwich,1123,Sun                                                     21/08/16 1:00 PM,Ipswich,677,2716164,1:1,Finished
+Derby,22,Fri                                                     26/08/16 8:45 PM,Burton Albion,2963,2716165,1:0,Finished
+Rotherham,1194,Sat                                                     27/08/16 4:00 PM,Barnsley,349,2716166,4:0,Finished
+Norwich,1123,Sat                                                     27/08/16 4:00 PM,Birmingham,337,2716167,3:0,Finished
+Fulham,931,Sat                                                     27/08/16 4:00 PM,Blackburn,164,2716168,0:1,Finished
+Sheff Wed,1035,Sat                                                     27/08/16 4:00 PM,Brentford,1148,2716169,1:1,Finished
+Aston Villa,405,Sat                                                     27/08/16 4:00 PM,Bristol City,698,2716170,3:1,Finished
+Reading,1032,Sat                                                     27/08/16 4:00 PM,Cardiff,603,2716171,0:1,Finished
+Wolves,543,Sat                                                     27/08/16 4:00 PM,Huddersfield,1110,2716172,1:0,Finished
+Preston,466,Sat                                                     27/08/16 4:00 PM,Ipswich,677,2716173,1:0,Finished
+Leeds,399,Sat                                                     27/08/16 4:00 PM,Nott'm Forest,703,2716174,3:1,Finished
+QPR,1039,Sat                                                     27/08/16 4:00 PM,Wigan,1071,2716175,0:1,Finished
+Brighton,1237,Sat                                                     27/08/16 4:00 PM,Newcastle,762,2716176,2:0,Finished
+Ipswich,677,Fri                                                     09/09/16 9:00 PM,Reading,1032,2716177,2:1,Finished
+Brentford,1148,Sat                                                     10/09/16 4:00 PM,Brighton,1237,2716178,0:2,Finished
+Birmingham,337,Sat                                                     10/09/16 4:00 PM,Fulham,931,2716179,0:1,Finished
+Huddersfield,1110,Sat                                                     10/09/16 4:00 PM,Leeds,399,2716180,0:1,Finished
+Cardiff,603,Sat                                                     10/09/16 4:00 PM,Norwich,1123,2716181,3:2,Finished
+Barnsley,349,Sat                                                     10/09/16 4:00 PM,Preston,466,2716182,1:2,Finished
+Blackburn,164,Sat                                                     10/09/16 4:00 PM,QPR,1039,2716183,1:1,Finished
+Bristol City,698,Sat                                                     10/09/16 4:00 PM,Rotherham,1194,2716184,2:2,Finished
+Wigan,1071,Sat                                                     10/09/16 4:00 PM,Sheff Wed,1035,2716185,2:1,Finished
+Burton Albion,2963,Sat                                                     10/09/16 4:00 PM,Wolves,543,2716186,1:1,Finished
+Newcastle,762,Sat                                                     10/09/16 4:00 PM,Derby,22,2716187,0:2,Finished
+Nott'm Forest,703,Sun                                                     11/09/16 2:15 PM,Aston Villa,405,2716188,2:2,Finished
+Huddersfield,1110,Tue                                                     13/09/16 8:45 PM,Brighton,1237,2716189,1:0,Finished
+Ipswich,677,Tue                                                     13/09/16 8:45 PM,Derby,22,2716190,0:1,Finished
+Burton Albion,2963,Tue                                                     13/09/16 8:45 PM,Fulham,931,2716191,1:1,Finished
+Blackburn,164,Tue                                                     13/09/16 8:45 PM,Leeds,399,2716192,2:1,Finished
+Wigan,1071,Tue                                                     13/09/16 8:45 PM,Norwich,1123,2716193,2:1,Finished
+Cardiff,603,Tue                                                     13/09/16 8:45 PM,Preston,466,2716194,3:0,Finished
+Newcastle,762,Tue                                                     13/09/16 8:45 PM,QPR,1039,2716195,0:6,Finished
+Barnsley,349,Tue                                                     13/09/16 8:45 PM,Wolves,543,2716197,0:4,Finished
+Bristol City,698,Tue                                                     13/09/16 8:45 PM,Sheff Wed,1035,2716196,3:2,Finished
+Birmingham,337,Tue                                                     13/09/16 8:45 PM,Reading,1032,2716198,0:0,Finished
+Brentford,1148,Wed                                                     14/09/16 8:45 PM,Aston Villa,405,2716199,1:1,Finished
+Nott'm Forest,703,Wed                                                     14/09/16 8:45 PM,Rotherham,1194,2716200,2:2,Finished
+Leeds,399,Sat                                                     17/09/16 1:30 PM,Cardiff,603,2716201,0:2,Finished
+Reading,1032,Sat                                                     17/09/16 1:30 PM,Barnsley,349,2716202,1:2,Finished
+Rotherham,1194,Sat                                                     17/09/16 1:30 PM,Blackburn,164,2716203,4:2,Finished
+Preston,466,Sat                                                     17/09/16 1:30 PM,Brentford,1148,2716204,5:0,Finished
+Derby,22,Sat                                                     17/09/16 1:30 PM,Bristol City,698,2716205,1:1,Finished
+Brighton,1237,Sat                                                     17/09/16 1:30 PM,Burton Albion,2963,2716206,0:1,Finished
+QPR,1039,Sat                                                     17/09/16 1:30 PM,Huddersfield,1110,2716207,2:1,Finished
+Aston Villa,405,Sat                                                     17/09/16 1:30 PM,Ipswich,677,2716208,0:0,Finished
+Wolves,543,Sat                                                     17/09/16 1:30 PM,Newcastle,762,2716209,0:2,Finished
+Norwich,1123,Sat                                                     17/09/16 1:30 PM,Nott'm Forest,703,2716210,1:2,Finished
+Fulham,931,Sat                                                     17/09/16 1:30 PM,Wigan,1071,2716211,0:0,Finished
+Sheff Wed,1035,Sat                                                     17/09/16 1:30 PM,Birmingham,337,2716212,2:1,Finished
+Wigan,1071,Fri                                                     23/09/16 8:45 PM,Preston,466,2716213,1:0,Finished
+Barnsley,349,Sat                                                     24/09/16 4:00 PM,Brighton,1237,2716214,2:0,Finished
+Blackburn,164,Sat                                                     24/09/16 4:00 PM,Derby,22,2716215,1:2,Finished
+Bristol City,698,Sat                                                     24/09/16 4:00 PM,Fulham,931,2716216,0:4,Finished
+Ipswich,677,Sat                                                     24/09/16 4:00 PM,Leeds,399,2716217,1:0,Finished
+Burton Albion,2963,Sat                                                     24/09/16 4:00 PM,Norwich,1123,2716218,3:1,Finished
+Birmingham,337,Sat                                                     24/09/16 4:00 PM,QPR,1039,2716219,1:1,Finished
+Huddersfield,1110,Sat                                                     24/09/16 4:00 PM,Reading,1032,2716220,1:0,Finished
+Cardiff,603,Sat                                                     24/09/16 4:00 PM,Rotherham,1194,2716221,1:2,Finished
+Nott'm Forest,703,Sat                                                     24/09/16 4:00 PM,Sheff Wed,1035,2716222,2:1,Finished
+Brentford,1148,Sat                                                     24/09/16 4:00 PM,Wolves,543,2716223,3:1,Finished
+Newcastle,762,Sat                                                     24/09/16 4:00 PM,Aston Villa,405,2716224,1:1,Finished
+Aston Villa,405,Tue                                                     27/09/16 8:45 PM,Barnsley,349,2716225,1:1,Finished
+Preston,466,Tue                                                     27/09/16 8:45 PM,Birmingham,337,2716226,2:2,Finished
+Sheff Wed,1035,Tue                                                     27/09/16 8:45 PM,Blackburn,164,2716227,0:1,Finished
+Reading,1032,Tue                                                     27/09/16 8:45 PM,Brentford,1148,2716228,4:1,Finished
+Leeds,399,Tue                                                     27/09/16 8:45 PM,Bristol City,698,2716229,1:0,Finished
+QPR,1039,Tue                                                     27/09/16 8:45 PM,Burton Albion,2963,2716230,1:1,Finished
+Derby,22,Tue                                                     27/09/16 8:45 PM,Cardiff,603,2716231,0:2,Finished
+Rotherham,1194,Tue                                                     27/09/16 8:45 PM,Huddersfield,1110,2716232,2:1,Finished
+Brighton,1237,Tue                                                     27/09/16 8:45 PM,Ipswich,677,2716233,0:0,Finished
+Fulham,931,Tue                                                     27/09/16 8:45 PM,Nott'm Forest,703,2716234,1:1,Finished
+Wolves,543,Tue                                                     27/09/16 8:45 PM,Wigan,1071,2716235,2:1,Finished
+Norwich,1123,Wed                                                     28/09/16 8:45 PM,Newcastle,762,2716236,4:3,Finished
+QPR,1039,Sat                                                     01/10/16 1:45 PM,Fulham,931,2716237,1:2,Finished
+Blackburn,164,Sat                                                     01/10/16 1:45 PM,Birmingham,337,2716238,1:0,Finished
+Wigan,1071,Sat                                                     01/10/16 1:45 PM,Brentford,1148,2716239,0:0,Finished
+Nott'm Forest,703,Sat                                                     01/10/16 1:45 PM,Bristol City,698,2716240,2:1,Finished
+Cardiff,603,Sat                                                     01/10/16 1:45 PM,Burton Albion,2963,2716241,2:0,Finished
+Huddersfield,1110,Sat                                                     01/10/16 1:45 PM,Ipswich,677,2716242,0:1,Finished
+Barnsley,349,Sat                                                     01/10/16 1:45 PM,Leeds,399,2716243,2:1,Finished
+Aston Villa,405,Sat                                                     01/10/16 1:45 PM,Preston,466,2716244,2:0,Finished
+Derby,22,Sat                                                     01/10/16 1:45 PM,Reading,1032,2716245,1:1,Finished
+Newcastle,762,Sat                                                     01/10/16 1:45 PM,Rotherham,1194,2716246,0:1,Finished
+Brighton,1237,Sat                                                     01/10/16 1:45 PM,Sheff Wed,1035,2716247,1:2,Finished
+Norwich,1123,Sat                                                     01/10/16 1:45 PM,Wolves,543,2716248,1:2,Finished
+Birmingham,337,Fri                                                     14/10/16 8:45 PM,Nott'm Forest,703,2716249,3:1,Finished
+Bristol City,698,Fri                                                     14/10/16 8:45 PM,Cardiff,603,2716254,2:1,Finished
+Fulham,931,Sat                                                     15/10/16 4:00 PM,Barnsley,349,2716251,2:4,Finished
+Ipswich,677,Sat                                                     15/10/16 4:00 PM,Blackburn,164,2716252,0:0,Finished
+Preston,466,Sat                                                     15/10/16 4:00 PM,Brighton,1237,2716253,2:2,Finished
+Leeds,399,Sat                                                     15/10/16 4:00 PM,Derby,22,2716255,1:0,Finished
+Brentford,1148,Sat                                                     15/10/16 4:00 PM,Newcastle,762,2716257,3:1,Finished
+Rotherham,1194,Sat                                                     15/10/16 4:00 PM,Norwich,1123,2716258,3:1,Finished
+Reading,1032,Sat                                                     15/10/16 4:00 PM,QPR,1039,2716259,1:1,Finished
+Burton Albion,2963,Sat                                                     15/10/16 4:00 PM,Wigan,1071,2716260,0:0,Finished
+Wolves,543,Sat                                                     15/10/16 4:00 PM,Aston Villa,405,2716250,1:1,Finished
+Sheff Wed,1035,Sun                                                     16/10/16 1:00 PM,Huddersfield,1110,2716256,0:1,Finished
+Newcastle,762,Tue                                                     18/10/16 8:45 PM,Barnsley,349,2716261,0:2,Finished
+Rotherham,1194,Tue                                                     18/10/16 8:45 PM,Birmingham,337,2716262,4:2,Finished
+Nott'm Forest,703,Tue                                                     18/10/16 8:45 PM,Blackburn,164,2716263,2:1,Finished
+Wolves,543,Tue                                                     18/10/16 8:45 PM,Brighton,1237,2716264,1:0,Finished
+Brentford,1148,Tue                                                     18/10/16 8:45 PM,Derby,22,2716266,0:0,Finished
+Norwich,1123,Tue                                                     18/10/16 8:45 PM,Fulham,931,2716267,2:2,Finished
+Burton Albion,2963,Tue                                                     18/10/16 8:45 PM,Ipswich,677,2716268,2:0,Finished
+Wigan,1071,Tue                                                     18/10/16 8:45 PM,Leeds,399,2716269,1:1,Finished
+Bristol City,698,Tue                                                     18/10/16 8:45 PM,QPR,1039,2716271,1:0,Finished
+Aston Villa,405,Tue                                                     18/10/16 8:45 PM,Reading,1032,2716272,1:2,Finished
+Sheff Wed,1035,Wed                                                     19/10/16 8:45 PM,Cardiff,603,2716265,1:1,Finished
+Huddersfield,1110,Wed                                                     19/10/16 8:45 PM,Preston,466,2716270,3:1,Finished
+Birmingham,337,Fri                                                     21/10/16 8:45 PM,Burton Albion,2963,2716276,2:0,Finished
+Fulham,931,Sat                                                     22/10/16 4:00 PM,Aston Villa,405,2716273,1:0,Finished
+Barnsley,349,Sat                                                     22/10/16 4:00 PM,Brentford,1148,2716274,0:2,Finished
+Blackburn,164,Sat                                                     22/10/16 4:00 PM,Bristol City,698,2716275,1:0,Finished
+Derby,22,Sat                                                     22/10/16 4:00 PM,Huddersfield,1110,2716277,1:0,Finished
+Ipswich,677,Sat                                                     22/10/16 4:00 PM,Newcastle,762,2716278,3:0,Finished
+Preston,466,Sat                                                     22/10/16 4:00 PM,Norwich,1123,2716279,0:1,Finished
+Reading,1032,Sat                                                     22/10/16 4:00 PM,Rotherham,1194,2716281,0:1,Finished
+QPR,1039,Sat                                                     22/10/16 4:00 PM,Sheff Wed,1035,2716282,1:0,Finished
+Brighton,1237,Sat                                                     22/10/16 4:00 PM,Wigan,1071,2716283,0:1,Finished
+Leeds,399,Sat                                                     22/10/16 4:00 PM,Wolves,543,2716284,0:1,Finished
+Cardiff,603,Sat                                                     22/10/16 4:00 PM,Nott'm Forest,703,2716280,1:2,Finished
+Brentford,1148,Fri                                                     28/10/16 8:45 PM,QPR,1039,2716294,0:2,Finished
+Bristol City,698,Sat                                                     29/10/16 4:00 PM,Barnsley,349,2716285,2:2,Finished
+Norwich,1123,Sat                                                     29/10/16 4:00 PM,Brighton,1237,2716287,5:0,Finished
+Wigan,1071,Sat                                                     29/10/16 4:00 PM,Cardiff,603,2716288,0:1,Finished
+Sheff Wed,1035,Sat                                                     29/10/16 4:00 PM,Derby,22,2716289,2:0,Finished
+Huddersfield,1110,Sat                                                     29/10/16 4:00 PM,Fulham,931,2716290,5:0,Finished
+Rotherham,1194,Sat                                                     29/10/16 4:00 PM,Ipswich,677,2716291,2:2,Finished
+Burton Albion,2963,Sat                                                     29/10/16 4:00 PM,Leeds,399,2716292,2:0,Finished
+Newcastle,762,Sat                                                     29/10/16 4:00 PM,Preston,466,2716293,1:2,Finished
+Nott'm Forest,703,Sat                                                     29/10/16 4:00 PM,Reading,1032,2716295,2:0,Finished
+Wolves,543,Sat                                                     29/10/16 4:00 PM,Blackburn,164,2716286,1:1,Finished
+Aston Villa,405,Sun                                                     30/10/16 1:00 PM,Birmingham,337,2716296,1:1,Finished
+Fulham,931,Fri                                                     04/11/16 8:45 PM,Brentford,1148,2716298,0:2,Finished
+Derby,22,Sat                                                     05/11/16 1:30 PM,Wolves,543,2716308,2:3,Finished
+Blackburn,164,Sat                                                     05/11/16 1:30 PM,Aston Villa,405,2716297,2:1,Finished
+Barnsley,349,Sat                                                     05/11/16 1:30 PM,Burton Albion,2963,2716300,0:0,Finished
+Birmingham,337,Sat                                                     05/11/16 1:30 PM,Huddersfield,1110,2716301,1:1,Finished
+Cardiff,603,Sat                                                     05/11/16 1:30 PM,Newcastle,762,2716302,2:1,Finished
+Leeds,399,Sat                                                     05/11/16 1:30 PM,Norwich,1123,2716303,2:3,Finished
+QPR,1039,Sat                                                     05/11/16 1:30 PM,Nott'm Forest,703,2716304,1:1,Finished
+Preston,466,Sat                                                     05/11/16 1:30 PM,Rotherham,1194,2716305,1:3,Finished
+Ipswich,677,Sat                                                     05/11/16 1:30 PM,Sheff Wed,1035,2716306,1:2,Finished
+Reading,1032,Sat                                                     05/11/16 1:30 PM,Wigan,1071,2716307,0:3,Finished
+Brighton,1237,Sat                                                     05/11/16 1:30 PM,Bristol City,698,2716299,0:2,Finished
+Aston Villa,405,Fri                                                     18/11/16 8:45 PM,Brighton,1237,2716312,1:1,Finished
+Wigan,1071,Sat                                                     19/11/16 4:00 PM,Barnsley,349,2716309,0:0,Finished
+Bristol City,698,Sat                                                     19/11/16 4:00 PM,Birmingham,337,2716310,1:0,Finished
+Brentford,1148,Sat                                                     19/11/16 4:00 PM,Blackburn,164,2716311,3:2,Finished
+Huddersfield,1110,Sat                                                     19/11/16 4:00 PM,Cardiff,603,2716313,3:2,Finished
+Rotherham,1194,Sat                                                     19/11/16 4:00 PM,Derby,22,2716314,3:0,Finished
+Sheff Wed,1035,Sat                                                     19/11/16 4:00 PM,Fulham,931,2716315,1:1,Finished
+Wolves,543,Sat                                                     19/11/16 4:00 PM,Preston,466,2716318,0:0,Finished
+Norwich,1123,Sat                                                     19/11/16 4:00 PM,QPR,1039,2716319,2:1,Finished
+Burton Albion,2963,Sat                                                     19/11/16 4:00 PM,Reading,1032,2716320,3:0,Finished
+Nott'm Forest,703,Sat                                                     19/11/16 4:00 PM,Ipswich,677,2716316,0:2,Finished
+Newcastle,762,Sun                                                     20/11/16 2:15 PM,Leeds,399,2716317,0:2,Finished
+Nott'm Forest,703,Fri                                                     25/11/16 8:45 PM,Barnsley,349,2716322,2:5,Finished
+Cardiff,603,Sat                                                     26/11/16 4:00 PM,Aston Villa,405,2716321,3:1,Finished
+Birmingham,337,Sat                                                     26/11/16 4:00 PM,Brentford,1148,2716323,1:2,Finished
+Fulham,931,Sat                                                     26/11/16 4:00 PM,Brighton,1237,2716324,2:1,Finished
+Norwich,1123,Sat                                                     26/11/16 4:00 PM,Derby,22,2716325,1:0,Finished
+QPR,1039,Sat                                                     26/11/16 4:00 PM,Ipswich,677,2716327,3:0,Finished
+Blackburn,164,Sat                                                     26/11/16 4:00 PM,Newcastle,762,2716328,0:1,Finished
+Burton Albion,2963,Sat                                                     26/11/16 4:00 PM,Preston,466,2716329,1:1,Finished
+Bristol City,698,Sat                                                     26/11/16 4:00 PM,Reading,1032,2716330,2:1,Finished
+Sheff Wed,1035,Sat                                                     26/11/16 4:00 PM,Wolves,543,2716332,0:2,Finished
+Leeds,399,Sat                                                     26/11/16 4:00 PM,Rotherham,1194,2716331,1:2,Finished
+Wigan,1071,Mon                                                     28/11/16 8:45 PM,Huddersfield,1110,2716326,1:2,Finished
+Wolves,543,Thu                                                     01/12/16 8:45 PM,QPR,1039,2716342,1:2,Finished
+Newcastle,762,Fri                                                     02/12/16 8:45 PM,Nott'm Forest,703,2716341,2:1,Finished
+Barnsley,349,Sat                                                     03/12/16 4:00 PM,Birmingham,337,2716333,0:3,Finished
+Huddersfield,1110,Sat                                                     03/12/16 4:00 PM,Blackburn,164,2716334,1:1,Finished
+Ipswich,677,Sat                                                     03/12/16 4:00 PM,Bristol City,698,2716335,2:0,Finished
+Rotherham,1194,Sat                                                     03/12/16 4:00 PM,Burton Albion,2963,2716336,2:1,Finished
+Brighton,1237,Sat                                                     03/12/16 4:00 PM,Cardiff,603,2716337,0:0,Finished
+Reading,1032,Sat                                                     03/12/16 4:00 PM,Fulham,931,2716338,5:0,Finished
+Brentford,1148,Sat                                                     03/12/16 4:00 PM,Norwich,1123,2716340,5:0,Finished
+Preston,466,Sat                                                     03/12/16 4:00 PM,Sheff Wed,1035,2716343,2:1,Finished
+Derby,22,Sat                                                     03/12/16 4:00 PM,Wigan,1071,2716344,0:1,Finished
+Aston Villa,405,Sat                                                     03/12/16 4:00 PM,Leeds,399,2716339,2:0,Finished
+Leeds,399,Fri                                                     09/12/16 8:45 PM,Brighton,1237,2716349,2:0,Finished
+Wigan,1071,Sat                                                     10/12/16 4:00 PM,Aston Villa,405,2716346,1:0,Finished
+Norwich,1123,Sat                                                     10/12/16 4:00 PM,Barnsley,349,2716347,2:1,Finished
+Burton Albion,2963,Sat                                                     10/12/16 4:00 PM,Brentford,1148,2716348,2:1,Finished
+Bristol City,698,Sat                                                     10/12/16 4:00 PM,Huddersfield,1110,2716350,2:1,Finished
+Cardiff,603,Sat                                                     10/12/16 4:00 PM,Ipswich,677,2716351,1:1,Finished
+Birmingham,337,Sat                                                     10/12/16 4:00 PM,Newcastle,762,2716352,4:0,Finished
+Sheff Wed,1035,Sat                                                     10/12/16 4:00 PM,Reading,1032,2716354,2:1,Finished
+QPR,1039,Sat                                                     10/12/16 4:00 PM,Rotherham,1194,2716355,1:0,Finished
+Fulham,931,Sat                                                     10/12/16 4:00 PM,Wolves,543,2716356,4:4,Finished
+Blackburn,164,Sat                                                     10/12/16 4:00 PM,Preston,466,2716353,3:2,Finished
+Nott'm Forest,703,Sun                                                     11/12/16 1:00 PM,Derby,22,2716345,3:0,Finished
+Ipswich,677,Tue                                                     13/12/16 8:45 PM,Birmingham,337,2716357,2:1,Finished
+Brighton,1237,Tue                                                     13/12/16 8:45 PM,Blackburn,164,2716358,2:3,Finished
+Brentford,1148,Tue                                                     13/12/16 8:45 PM,Bristol City,698,2716359,0:1,Finished
+Huddersfield,1110,Tue                                                     13/12/16 8:45 PM,Burton Albion,2963,2716360,0:1,Finished
+Wolves,543,Tue                                                     13/12/16 8:45 PM,Cardiff,603,2716361,2:1,Finished
+Rotherham,1194,Tue                                                     13/12/16 8:45 PM,Fulham,931,2716362,2:1,Finished
+Reading,1032,Tue                                                     13/12/16 8:45 PM,Leeds,399,2716363,2:0,Finished
+Aston Villa,405,Tue                                                     13/12/16 8:45 PM,Norwich,1123,2716364,1:0,Finished
+Barnsley,349,Tue                                                     13/12/16 8:45 PM,Sheff Wed,1035,2716367,2:0,Finished
+Preston,466,Wed                                                     14/12/16 8:45 PM,Nott'm Forest,703,2716365,1:1,Finished
+Derby,22,Wed                                                     14/12/16 8:45 PM,QPR,1039,2716366,0:1,Finished
+Newcastle,762,Wed                                                     14/12/16 8:45 PM,Wigan,1071,2716368,0:2,Finished
+Huddersfield,1110,Fri                                                     16/12/16 8:45 PM,Norwich,1123,2716376,1:2,Finished
+Reading,1032,Sat                                                     17/12/16 4:00 PM,Blackburn,164,2716370,2:3,Finished
+Preston,466,Sat                                                     17/12/16 4:00 PM,Bristol City,698,2716371,1:2,Finished
+Newcastle,762,Sat                                                     17/12/16 4:00 PM,Burton Albion,2963,2716372,1:2,Finished
+Barnsley,349,Sat                                                     17/12/16 4:00 PM,Cardiff,603,2716373,3:4,Finished
+Derby,22,Sat                                                     17/12/16 4:00 PM,Fulham,931,2716374,2:2,Finished
+Brentford,1148,Sat                                                     17/12/16 4:00 PM,Leeds,399,2716375,1:0,Finished
+Wolves,543,Sat                                                     17/12/16 4:00 PM,Nott'm Forest,703,2716377,0:2,Finished
+Rotherham,1194,Sat                                                     17/12/16 4:00 PM,Sheff Wed,1035,2716379,1:0,Finished
+Ipswich,677,Sat                                                     17/12/16 4:00 PM,Wigan,1071,2716380,2:3,Finished
+Brighton,1237,Sat                                                     17/12/16 4:00 PM,Birmingham,337,2716369,1:2,Finished
+Aston Villa,405,Sun                                                     18/12/16 1:00 PM,QPR,1039,2716378,0:1,Finished
+Cardiff,603,Mon                                                     26/12/16 2:00 PM,Brentford,1148,2716381,2:2,Finished
+Burton Albion,2963,Mon                                                     26/12/16 2:00 PM,Aston Villa,405,2716383,2:1,Finished
+Blackburn,164,Mon                                                     26/12/16 2:00 PM,Barnsley,349,2716384,2:0,Finished
+Nott'm Forest,703,Mon                                                     26/12/16 2:00 PM,Huddersfield,1110,2716386,2:1,Finished
+Fulham,931,Mon                                                     26/12/16 2:00 PM,Ipswich,677,2716387,0:2,Finished
+Leeds,399,Mon                                                     26/12/16 2:00 PM,Preston,466,2716389,1:4,Finished
+Norwich,1123,Mon                                                     26/12/16 2:00 PM,Reading,1032,2716390,3:1,Finished
+Wigan,1071,Mon                                                     26/12/16 2:00 PM,Rotherham,1194,2716391,3:2,Finished
+Bristol City,698,Mon                                                     26/12/16 2:00 PM,Wolves,543,2716392,3:2,Finished
+Sheff Wed,1035,Mon                                                     26/12/16 2:00 PM,Newcastle,762,2716388,0:1,Finished
+QPR,1039,Tue                                                     27/12/16 1:30 PM,Brighton,1237,2716385,3:0,Finished
+Birmingham,337,Tue                                                     27/12/16 1:30 PM,Derby,22,2716382,1:0,Finished
+Leeds,399,Thu                                                     29/12/16 8:45 PM,Aston Villa,405,2716398,1:1,Finished
+Burton Albion,2963,Thu                                                     29/12/16 8:45 PM,Rotherham,1194,2716403,1:2,Finished
+Bristol City,698,Fri                                                     30/12/16 8:45 PM,Ipswich,677,2716394,2:1,Finished
+Nott'm Forest,703,Fri                                                     30/12/16 8:45 PM,Newcastle,762,2716401,3:1,Finished
+Blackburn,164,Sat                                                     31/12/16 1:30 PM,Huddersfield,1110,2716396,1:1,Finished
+Birmingham,337,Sat                                                     31/12/16 1:30 PM,Barnsley,349,2716399,2:2,Finished
+Wigan,1071,Sat                                                     31/12/16 1:30 PM,Derby,22,2716400,0:0,Finished
+Sheff Wed,1035,Sat                                                     31/12/16 1:30 PM,Preston,466,2716402,1:1,Finished
+QPR,1039,Sat                                                     31/12/16 1:30 PM,Wolves,543,2716404,1:2,Finished
+Norwich,1123,Sat                                                     31/12/16 1:30 PM,Brentford,1148,2716397,0:0,Finished
+Cardiff,603,Tue                                                     24/01/17 8:45 PM,Brighton,1237,2716393,1:0,Finished
+Fulham,931,Tue                                                     24/01/17 8:45 PM,Reading,1032,2716395,1:0,Finished
+Brentford,1148,Mon                                                     02/01/17 4:00 PM,Birmingham,337,2716405,1:3,Finished
+Newcastle,762,Mon                                                     02/01/17 4:00 PM,Blackburn,164,2716406,1:0,Finished
+Reading,1032,Mon                                                     02/01/17 4:00 PM,Bristol City,698,2716407,2:3,Finished
+Preston,466,Mon                                                     02/01/17 4:00 PM,Burton Albion,2963,2716408,0:1,Finished
+Aston Villa,405,Mon                                                     02/01/17 4:00 PM,Cardiff,603,2716409,1:0,Finished
+Brighton,1237,Mon                                                     02/01/17 4:00 PM,Fulham,931,2716410,1:2,Finished
+Rotherham,1194,Mon                                                     02/01/17 4:00 PM,Leeds,399,2716411,3:0,Finished
+Derby,22,Mon                                                     02/01/17 4:00 PM,Norwich,1123,2716412,3:0,Finished
+Barnsley,349,Mon                                                     02/01/17 4:00 PM,Nott'm Forest,703,2716413,0:1,Finished
+Ipswich,677,Mon                                                     02/01/17 4:00 PM,QPR,1039,2716414,2:1,Finished
+Wolves,543,Mon                                                     02/01/17 4:00 PM,Sheff Wed,1035,2716415,0:0,Finished
+Huddersfield,1110,Mon                                                     02/01/17 4:00 PM,Wigan,1071,2716416,0:1,Finished
+QPR,1039,Thu                                                     12/01/17 9:00 PM,Reading,1032,2716425,0:1,Finished
+Derby,22,Fri                                                     13/01/17 8:45 PM,Leeds,399,2716423,1:0,Finished
+Cardiff,603,Sat                                                     14/01/17 1:00 PM,Bristol City,698,2716419,2:3,Finished
+Nott'm Forest,703,Sat                                                     14/01/17 1:00 PM,Birmingham,337,2716417,0:0,Finished
+Newcastle,762,Sat                                                     14/01/17 1:00 PM,Brentford,1148,2716418,1:2,Finished
+Wigan,1071,Sat                                                     14/01/17 1:00 PM,Burton Albion,2963,2716420,0:2,Finished
+Barnsley,349,Sat                                                     14/01/17 1:00 PM,Fulham,931,2716421,2:0,Finished
+Blackburn,164,Sat                                                     14/01/17 1:00 PM,Ipswich,677,2716422,3:2,Finished
+Brighton,1237,Sat                                                     14/01/17 1:00 PM,Preston,466,2716424,2:0,Finished
+Norwich,1123,Sat                                                     14/01/17 1:00 PM,Rotherham,1194,2716426,2:1,Finished
+Huddersfield,1110,Sat                                                     14/01/17 1:00 PM,Sheff Wed,1035,2716427,2:0,Finished
+Aston Villa,405,Sat                                                     14/01/17 1:00 PM,Wolves,543,2716428,1:0,Finished
+Sheff Wed,1035,Fri                                                     20/01/17 8:45 PM,Brighton,1237,2716432,2:1,Finished
+Fulham,931,Sat                                                     21/01/17 1:30 PM,QPR,1039,2716439,1:1,Finished
+Preston,466,Sat                                                     21/01/17 1:30 PM,Aston Villa,405,2716429,2:2,Finished
+Birmingham,337,Sat                                                     21/01/17 1:30 PM,Blackburn,164,2716431,1:1,Finished
+Burton Albion,2963,Sat                                                     21/01/17 1:30 PM,Cardiff,603,2716433,1:0,Finished
+Reading,1032,Sat                                                     21/01/17 1:30 PM,Derby,22,2716434,3:2,Finished
+Ipswich,677,Sat                                                     21/01/17 1:30 PM,Huddersfield,1110,2716435,2:0,Finished
+Rotherham,1194,Sat                                                     21/01/17 1:30 PM,Newcastle,762,2716436,4:0,Finished
+Wolves,543,Sat                                                     21/01/17 1:30 PM,Norwich,1123,2716437,3:1,Finished
+Bristol City,698,Sat                                                     21/01/17 1:30 PM,Nott'm Forest,703,2716438,1:0,Finished
+Brentford,1148,Sat                                                     21/01/17 1:30 PM,Wigan,1071,2716440,2:1,Finished
+Leeds,399,Sat                                                     21/01/17 1:30 PM,Barnsley,349,2716430,3:2,Finished
+Nott'm Forest,703,Wed                                                     25/01/17 8:45 PM,Leeds,399,2716445,2:0,Finished
+Birmingham,337,Sat                                                     28/01/17 4:00 PM,Norwich,1123,2716446,2:0,Finished
+Ipswich,677,Sat                                                     28/01/17 4:00 PM,Preston,466,2716447,1:1,Finished
+Cardiff,603,Sat                                                     28/01/17 4:00 PM,Reading,1032,2716449,2:1,Finished
+Barnsley,349,Sat                                                     28/01/17 4:00 PM,Rotherham,1194,2716450,0:1,Finished
+Burton Albion,2963,Tue                                                     21/02/17 8:45 PM,Derby,22,2716443,0:0,Finished
+Wigan,1071,Tue                                                     21/02/17 8:45 PM,QPR,1039,2716448,2:1,Finished
+Brentford,1148,Tue                                                     21/02/17 8:45 PM,Sheff Wed,1035,2716451,1:2,Finished
+Bristol City,698,Tue                                                     28/02/17 8:45 PM,Aston Villa,405,2716441,2:0,Finished
+Newcastle,762,Tue                                                     28/02/17 8:45 PM,Brighton,1237,2716442,1:2,Finished
+Blackburn,164,Tue                                                     14/03/17 8:45 PM,Fulham,931,2716444,2:2,Finished
+Huddersfield,1110,Tue                                                     25/04/17 8:45 PM,Wolves,543,2716452,0:1,Finished
+Wolves,543,Tue                                                     31/01/17 8:45 PM,Barnsley,349,2716453,1:3,Finished
+Reading,1032,Tue                                                     31/01/17 8:45 PM,Birmingham,337,2716454,0:1,Finished
+Aston Villa,405,Tue                                                     31/01/17 8:45 PM,Brentford,1148,2716455,3:0,Finished
+Sheff Wed,1035,Tue                                                     31/01/17 8:45 PM,Bristol City,698,2716456,2:2,Finished
+Preston,466,Tue                                                     31/01/17 8:45 PM,Cardiff,603,2716458,2:0,Finished
+Derby,22,Tue                                                     31/01/17 8:45 PM,Ipswich,677,2716460,0:3,Finished
+Rotherham,1194,Tue                                                     31/01/17 8:45 PM,Nott'm Forest,703,2716461,2:0,Finished
+Fulham,931,Wed                                                     01/02/17 8:45 PM,Burton Albion,2963,2716457,0:2,Finished
+Leeds,399,Wed                                                     01/02/17 8:45 PM,Blackburn,164,2716463,1:2,Finished
+QPR,1039,Wed                                                     01/02/17 8:45 PM,Newcastle,762,2716464,2:2,Finished
+Brighton,1237,Thu                                                     02/02/17 8:45 PM,Huddersfield,1110,2716459,3:1,Finished
+Norwich,1123,Tue                                                     07/02/17 8:45 PM,Wigan,1071,2716462,2:2,Finished
+Sheff Wed,1035,Fri                                                     03/02/17 8:45 PM,Wigan,1071,2716476,0:1,Finished
+Preston,466,Sat                                                     04/02/17 4:00 PM,Barnsley,349,2716466,0:0,Finished
+Fulham,931,Sat                                                     04/02/17 4:00 PM,Birmingham,337,2716467,1:0,Finished
+QPR,1039,Sat                                                     04/02/17 4:00 PM,Blackburn,164,2716468,1:0,Finished
+Rotherham,1194,Sat                                                     04/02/17 4:00 PM,Bristol City,698,2716470,1:0,Finished
+Wolves,543,Sat                                                     04/02/17 4:00 PM,Burton Albion,2963,2716471,2:1,Finished
+Norwich,1123,Sat                                                     04/02/17 4:00 PM,Cardiff,603,2716472,0:1,Finished
+Reading,1032,Sat                                                     04/02/17 4:00 PM,Ipswich,677,2716473,2:2,Finished
+Derby,22,Sat                                                     04/02/17 4:00 PM,Newcastle,762,2716474,1:0,Finished
+Aston Villa,405,Sat                                                     04/02/17 4:00 PM,Nott'm Forest,703,2716475,2:1,Finished
+Leeds,399,Sun                                                     05/02/17 1:00 PM,Huddersfield,1110,2716465,2:1,Finished
+Brighton,1237,Sun                                                     05/02/17 1:00 PM,Brentford,1148,2716469,3:3,Finished
+Birmingham,337,Fri                                                     10/02/17 8:45 PM,Sheff Wed,1035,2716487,3:0,Finished
+Ipswich,677,Sat                                                     11/02/17 4:00 PM,Aston Villa,405,2716477,0:1,Finished
+Burton Albion,2963,Sat                                                     11/02/17 4:00 PM,Brighton,1237,2716478,4:1,Finished
+Bristol City,698,Sat                                                     11/02/17 4:00 PM,Derby,22,2716479,3:3,Finished
+Wigan,1071,Sat                                                     11/02/17 4:00 PM,Fulham,931,2716480,3:2,Finished
+Cardiff,603,Sat                                                     11/02/17 4:00 PM,Leeds,399,2716481,0:2,Finished
+Nott'm Forest,703,Sat                                                     11/02/17 4:00 PM,Norwich,1123,2716482,5:1,Finished
+Brentford,1148,Sat                                                     11/02/17 4:00 PM,Preston,466,2716483,4:2,Finished
+Huddersfield,1110,Sat                                                     11/02/17 4:00 PM,QPR,1039,2716484,1:2,Finished
+Barnsley,349,Sat                                                     11/02/17 4:00 PM,Reading,1032,2716485,0:0,Finished
+Blackburn,164,Sat                                                     11/02/17 4:00 PM,Rotherham,1194,2716486,1:1,Finished
+Newcastle,762,Sat                                                     11/02/17 4:00 PM,Wolves,543,2716488,0:1,Finished
+Burton Albion,2963,Sat                                                     28/01/17 4:00 PM,QPR,1039,2716496,1:2,Finished
+Barnsley,349,Tue                                                     14/02/17 8:45 PM,Aston Villa,405,2716489,1:3,Finished
+Ipswich,677,Tue                                                     14/02/17 8:45 PM,Brighton,1237,2716490,1:1,Finished
+Cardiff,603,Tue                                                     14/02/17 8:45 PM,Derby,22,2716491,3:4,Finished
+Nott'm Forest,703,Tue                                                     14/02/17 8:45 PM,Fulham,931,2716492,3:2,Finished
+Bristol City,698,Tue                                                     14/02/17 8:45 PM,Leeds,399,2716493,2:1,Finished
+Newcastle,762,Tue                                                     14/02/17 8:45 PM,Norwich,1123,2716494,2:2,Finished
+Birmingham,337,Tue                                                     14/02/17 8:45 PM,Preston,466,2716495,2:1,Finished
+Huddersfield,1110,Tue                                                     14/02/17 8:45 PM,Rotherham,1194,2716497,2:3,Finished
+Blackburn,164,Tue                                                     14/02/17 8:45 PM,Sheff Wed,1035,2716498,2:1,Finished
+Wigan,1071,Tue                                                     14/02/17 8:45 PM,Wolves,543,2716499,0:1,Finished
+Brentford,1148,Tue                                                     14/02/17 8:45 PM,Reading,1032,2716500,3:2,Finished
+Brighton,1237,Sat                                                     18/02/17 4:00 PM,Barnsley,349,2716501,0:2,Finished
+QPR,1039,Sat                                                     18/02/17 4:00 PM,Birmingham,337,2716502,1:4,Finished
+Norwich,1123,Sat                                                     18/02/17 4:00 PM,Burton Albion,2963,2716506,2:1,Finished
+Rotherham,1194,Sat                                                     18/02/17 4:00 PM,Cardiff,603,2716507,5:0,Finished
+Leeds,399,Sat                                                     18/02/17 4:00 PM,Ipswich,677,2716509,1:1,Finished
+Sheff Wed,1035,Sat                                                     18/02/17 4:00 PM,Nott'm Forest,703,2716511,1:2,Finished
+Preston,466,Sat                                                     18/02/17 4:00 PM,Wigan,1071,2716512,0:0,Finished
+Aston Villa,405,Mon                                                     20/02/17 9:00 PM,Newcastle,762,2716510,2:0,Finished
+Reading,1032,Tue                                                     21/02/17 8:45 PM,Huddersfield,1110,2716508,1:0,Finished
+Fulham,931,Wed                                                     22/02/17 9:00 PM,Bristol City,698,2716505,0:2,Finished
+Derby,22,Tue                                                     28/02/17 8:45 PM,Blackburn,164,2716503,1:0,Finished
+Wolves,543,Tue                                                     14/03/17 8:45 PM,Brentford,1148,2716504,1:2,Finished
+Blackburn,164,Fri                                                     24/02/17 8:45 PM,Burton Albion,2963,2716513,1:1,Finished
+Birmingham,337,Fri                                                     24/02/17 8:45 PM,Wolves,543,2716522,1:2,Finished
+Sheff Wed,1035,Sat                                                     25/02/17 1:30 PM,Leeds,399,2716518,1:0,Finished
+Derby,22,Sat                                                     25/02/17 1:30 PM,Aston Villa,405,2716514,1:0,Finished
+Huddersfield,1110,Sat                                                     25/02/17 1:30 PM,Barnsley,349,2716515,1:1,Finished
+Fulham,931,Sat                                                     25/02/17 1:30 PM,Cardiff,603,2716517,2:2,Finished
+Bristol City,698,Sat                                                     25/02/17 1:30 PM,Newcastle,762,2716519,2:2,Finished
+QPR,1039,Sat                                                     25/02/17 1:30 PM,Preston,466,2716520,2:1,Finished
+Nott'm Forest,703,Sat                                                     25/02/17 1:30 PM,Wigan,1071,2716521,0:0,Finished
+Rotherham,1194,Sat                                                     25/02/17 1:30 PM,Brentford,1148,2716686,4:2,Finished
+Reading,1032,Sat                                                     25/02/17 1:30 PM,Brighton,1237,2716516,3:0,Finished
+Ipswich,677,Sun                                                     26/02/17 1:00 PM,Norwich,1123,2716523,1:1,Finished
+Leeds,399,Fri                                                     03/03/17 8:45 PM,Birmingham,337,2716524,1:3,Finished
+Wigan,1071,Sat                                                     04/03/17 4:00 PM,Blackburn,164,2716525,1:0,Finished
+Burton Albion,2963,Sat                                                     04/03/17 4:00 PM,Bristol City,698,2716526,0:0,Finished
+Barnsley,349,Sat                                                     04/03/17 4:00 PM,Derby,22,2716527,2:1,Finished
+Preston,466,Sat                                                     04/03/17 4:00 PM,Fulham,931,2716528,3:1,Finished
+Brentford,1148,Sat                                                     04/03/17 4:00 PM,Ipswich,677,2716530,1:1,Finished
+Brighton,1237,Sat                                                     04/03/17 4:00 PM,Nott'm Forest,703,2716531,3:0,Finished
+Cardiff,603,Sat                                                     04/03/17 4:00 PM,QPR,1039,2716532,2:1,Finished
+Wolves,543,Sat                                                     04/03/17 4:00 PM,Reading,1032,2716533,2:1,Finished
+Aston Villa,405,Sat                                                     04/03/17 4:00 PM,Rotherham,1194,2716534,0:2,Finished
+Norwich,1123,Sat                                                     04/03/17 4:00 PM,Sheff Wed,1035,2716535,5:1,Finished
+Newcastle,762,Sat                                                     04/03/17 4:00 PM,Huddersfield,1110,2716529,1:3,Finished
+Wigan,1071,Tue                                                     07/03/17 8:45 PM,Birmingham,337,2716536,0:1,Finished
+Cardiff,603,Tue                                                     07/03/17 8:45 PM,Blackburn,164,2716537,1:1,Finished
+Norwich,1123,Tue                                                     07/03/17 8:45 PM,Bristol City,698,2716538,1:1,Finished
+Preston,466,Tue                                                     07/03/17 8:45 PM,Derby,22,2716539,1:1,Finished
+Leeds,399,Tue                                                     07/03/17 8:45 PM,Fulham,931,2716540,1:1,Finished
+Aston Villa,405,Tue                                                     07/03/17 8:45 PM,Huddersfield,1110,2716541,1:0,Finished
+Wolves,543,Tue                                                     07/03/17 8:45 PM,Ipswich,677,2716542,0:0,Finished
+Brentford,1148,Tue                                                     07/03/17 8:45 PM,Nott'm Forest,703,2716543,2:3,Finished
+Barnsley,349,Tue                                                     07/03/17 8:45 PM,QPR,1039,2716544,2:1,Finished
+Brighton,1237,Tue                                                     07/03/17 8:45 PM,Rotherham,1194,2716545,0:2,Finished
+Burton Albion,2963,Tue                                                     07/03/17 8:45 PM,Sheff Wed,1035,2716546,1:1,Finished
+Newcastle,762,Tue                                                     07/03/17 8:45 PM,Reading,1032,2716547,0:0,Finished
+Derby,22,Fri                                                     10/03/17 8:45 PM,Brighton,1237,2716551,3:0,Finished
+Sheff Wed,1035,Sat                                                     11/03/17 4:00 PM,Aston Villa,405,2716548,2:0,Finished
+Ipswich,677,Sat                                                     11/03/17 4:00 PM,Barnsley,349,2716549,1:1,Finished
+Huddersfield,1110,Sat                                                     11/03/17 4:00 PM,Brentford,1148,2716550,0:1,Finished
+Nott'm Forest,703,Sat                                                     11/03/17 4:00 PM,Burton Albion,2963,2716552,1:0,Finished
+Birmingham,337,Sat                                                     11/03/17 4:00 PM,Cardiff,603,2716553,1:1,Finished
+QPR,1039,Sat                                                     11/03/17 4:00 PM,Leeds,399,2716554,0:0,Finished
+Fulham,931,Sat                                                     11/03/17 4:00 PM,Newcastle,762,2716555,1:3,Finished
+Blackburn,164,Sat                                                     11/03/17 4:00 PM,Norwich,1123,2716556,2:2,Finished
+Reading,1032,Sat                                                     11/03/17 4:00 PM,Preston,466,2716557,3:0,Finished
+Bristol City,698,Sat                                                     11/03/17 4:00 PM,Wigan,1071,2716558,0:1,Finished
+Rotherham,1194,Sat                                                     11/03/17 4:00 PM,Wolves,543,2716559,1:0,Finished
+Reading,1032,Fri                                                     17/03/17 8:45 PM,Sheff Wed,1035,2716560,0:2,Finished
+Huddersfield,1110,Fri                                                     17/03/17 8:45 PM,Bristol City,698,2716564,4:0,Finished
+Preston,466,Sat                                                     18/03/17 2:00 PM,Blackburn,164,2716561,2:2,Finished
+Derby,22,Sat                                                     18/03/17 2:00 PM,Nott'm Forest,703,2716562,2:2,Finished
+Newcastle,762,Sat                                                     18/03/17 2:00 PM,Birmingham,337,2716563,0:0,Finished
+Brentford,1148,Sat                                                     18/03/17 2:00 PM,Burton Albion,2963,2716565,3:5,Finished
+Ipswich,677,Sat                                                     18/03/17 2:00 PM,Cardiff,603,2716566,3:1,Finished
+Wolves,543,Sat                                                     18/03/17 2:00 PM,Fulham,931,2716567,1:3,Finished
+Barnsley,349,Sat                                                     18/03/17 2:00 PM,Norwich,1123,2716569,2:0,Finished
+Rotherham,1194,Sat                                                     18/03/17 2:00 PM,QPR,1039,2716570,5:1,Finished
+Aston Villa,405,Sat                                                     18/03/17 2:00 PM,Wigan,1071,2716571,0:2,Finished
+Brighton,1237,Sat                                                     18/03/17 2:00 PM,Leeds,399,2716568,2:0,Finished
+QPR,1039,Fri                                                     31/03/17 8:45 PM,Derby,22,2716576,1:0,Finished
+Sheff Wed,1035,Sat                                                     01/04/17 1:30 PM,Barnsley,349,2716573,1:1,Finished
+Norwich,1123,Sat                                                     01/04/17 1:30 PM,Aston Villa,405,2716572,2:0,Finished
+Bristol City,698,Sat                                                     01/04/17 1:30 PM,Brentford,1148,2716574,2:0,Finished
+Blackburn,164,Sat                                                     01/04/17 1:30 PM,Brighton,1237,2716575,1:0,Finished
+Burton Albion,2963,Sat                                                     01/04/17 1:30 PM,Huddersfield,1110,2716577,0:1,Finished
+Birmingham,337,Sat                                                     01/04/17 1:30 PM,Ipswich,677,2716578,1:1,Finished
+Wigan,1071,Sat                                                     01/04/17 1:30 PM,Newcastle,762,2716579,2:1,Finished
+Nott'm Forest,703,Sat                                                     01/04/17 1:30 PM,Preston,466,2716580,1:1,Finished
+Fulham,931,Sat                                                     01/04/17 1:30 PM,Rotherham,1194,2716582,0:1,Finished
+Cardiff,603,Sat                                                     01/04/17 1:30 PM,Wolves,543,2716583,3:1,Finished
+Leeds,399,Sat                                                     01/04/17 1:30 PM,Reading,1032,2716581,1:0,Finished
+QPR,1039,Tue                                                     04/04/17 8:45 PM,Aston Villa,405,2716584,1:0,Finished
+Cardiff,603,Tue                                                     04/04/17 8:45 PM,Barnsley,349,2716585,0:0,Finished
+Leeds,399,Tue                                                     04/04/17 8:45 PM,Brentford,1148,2716586,2:0,Finished
+Birmingham,337,Tue                                                     04/04/17 8:45 PM,Brighton,1237,2716587,3:1,Finished
+Fulham,931,Tue                                                     04/04/17 8:45 PM,Derby,22,2716588,4:2,Finished
+Wigan,1071,Tue                                                     04/04/17 8:45 PM,Ipswich,677,2716590,3:0,Finished
+Bristol City,698,Tue                                                     04/04/17 8:45 PM,Preston,466,2716591,5:0,Finished
+Sheff Wed,1035,Tue                                                     04/04/17 8:45 PM,Rotherham,1194,2716592,0:2,Finished
+Nott'm Forest,703,Tue                                                     04/04/17 8:45 PM,Wolves,543,2716593,1:0,Finished
+Blackburn,164,Tue                                                     04/04/17 8:45 PM,Reading,1032,2716594,3:1,Finished
+Norwich,1123,Wed                                                     05/04/17 8:45 PM,Huddersfield,1110,2716589,3:0,Finished
+Burton Albion,2963,Wed                                                     05/04/17 8:45 PM,Newcastle,762,2716595,1:0,Finished
+Brighton,1237,Fri                                                     07/04/17 8:45 PM,QPR,1039,2716605,1:2,Finished
+Derby,22,Sat                                                     08/04/17 4:00 PM,Birmingham,337,2716596,1:2,Finished
+Barnsley,349,Sat                                                     08/04/17 4:00 PM,Blackburn,164,2716597,0:2,Finished
+Wolves,543,Sat                                                     08/04/17 4:00 PM,Bristol City,698,2716598,3:1,Finished
+Aston Villa,405,Sat                                                     08/04/17 4:00 PM,Burton Albion,2963,2716599,1:1,Finished
+Brentford,1148,Sat                                                     08/04/17 4:00 PM,Cardiff,603,2716600,2:1,Finished
+Ipswich,677,Sat                                                     08/04/17 4:00 PM,Fulham,931,2716601,3:1,Finished
+Preston,466,Sat                                                     08/04/17 4:00 PM,Leeds,399,2716602,3:0,Finished
+Reading,1032,Sat                                                     08/04/17 4:00 PM,Norwich,1123,2716603,7:1,Finished
+Huddersfield,1110,Sat                                                     08/04/17 4:00 PM,Nott'm Forest,703,2716604,2:0,Finished
+Rotherham,1194,Sat                                                     08/04/17 4:00 PM,Wigan,1071,2716607,3:2,Finished
+Newcastle,762,Sat                                                     08/04/17 4:00 PM,Sheff Wed,1035,2716606,2:1,Finished
+Barnsley,349,Thu                                                     13/04/17 8:45 PM,Wigan,1071,2716619,3:2,Finished
+Derby,22,Fri                                                     14/04/17 4:00 PM,Brentford,1148,2716608,4:0,Finished
+Preston,466,Fri                                                     14/04/17 4:00 PM,Huddersfield,1110,2716610,3:2,Finished
+Fulham,931,Fri                                                     14/04/17 4:00 PM,Norwich,1123,2716611,1:3,Finished
+Blackburn,164,Fri                                                     14/04/17 4:00 PM,Nott'm Forest,703,2716612,0:1,Finished
+Birmingham,337,Fri                                                     14/04/17 4:00 PM,Rotherham,1194,2716613,1:1,Finished
+Cardiff,603,Fri                                                     14/04/17 4:00 PM,Sheff Wed,1035,2716614,1:0,Finished
+QPR,1039,Fri                                                     14/04/17 4:00 PM,Bristol City,698,2716617,2:1,Finished
+Brighton,1237,Fri                                                     14/04/17 4:00 PM,Wolves,543,2716615,0:2,Finished
+Ipswich,677,Fri                                                     14/04/17 4:00 PM,Burton Albion,2963,2716609,1:2,Finished
+Leeds,399,Fri                                                     14/04/17 4:00 PM,Newcastle,762,2716618,1:1,Finished
+Reading,1032,Sat                                                     15/04/17 4:00 PM,Aston Villa,405,2716616,1:3,Finished
+Aston Villa,405,Mon                                                     17/04/17 3:45 PM,Fulham,931,2716626,3:1,Finished
+Brentford,1148,Mon                                                     17/04/17 3:45 PM,Barnsley,349,2716620,1:1,Finished
+Burton Albion,2963,Mon                                                     17/04/17 3:45 PM,Birmingham,337,2716621,0:2,Finished
+Bristol City,698,Mon                                                     17/04/17 3:45 PM,Blackburn,164,2716622,1:1,Finished
+Wigan,1071,Mon                                                     17/04/17 3:45 PM,Brighton,1237,2716623,2:1,Finished
+Nott'm Forest,703,Mon                                                     17/04/17 3:45 PM,Cardiff,603,2716624,1:0,Finished
+Newcastle,762,Mon                                                     17/04/17 3:45 PM,Ipswich,677,2716627,3:1,Finished
+Wolves,543,Mon                                                     17/04/17 3:45 PM,Leeds,399,2716628,0:1,Finished
+Norwich,1123,Mon                                                     17/04/17 3:45 PM,Preston,466,2716629,1:3,Finished
+Sheff Wed,1035,Mon                                                     17/04/17 3:45 PM,QPR,1039,2716630,1:2,Finished
+Rotherham,1194,Mon                                                     17/04/17 3:45 PM,Reading,1032,2716631,2:1,Finished
+Huddersfield,1110,Mon                                                     17/04/17 3:45 PM,Derby,22,2716625,1:1,Finished
+Brighton,1237,Fri                                                     21/04/17 8:45 PM,Norwich,1123,2716637,2:0,Finished
+QPR,1039,Sat                                                     22/04/17 4:00 PM,Brentford,1148,2716632,3:1,Finished
+Barnsley,349,Sat                                                     22/04/17 4:00 PM,Bristol City,698,2716633,3:2,Finished
+Leeds,399,Sat                                                     22/04/17 4:00 PM,Burton Albion,2963,2716634,2:1,Finished
+Fulham,931,Sat                                                     22/04/17 4:00 PM,Huddersfield,1110,2716635,1:4,Finished
+Reading,1032,Sat                                                     22/04/17 4:00 PM,Nott'm Forest,703,2716638,3:2,Finished
+Ipswich,677,Sat                                                     22/04/17 4:00 PM,Rotherham,1194,2716639,1:0,Finished
+Derby,22,Sat                                                     22/04/17 4:00 PM,Sheff Wed,1035,2716640,2:1,Finished
+Cardiff,603,Sat                                                     22/04/17 4:00 PM,Wigan,1071,2716641,0:0,Finished
+Blackburn,164,Sat                                                     22/04/17 4:00 PM,Wolves,543,2716642,0:0,Finished
+Birmingham,337,Sun                                                     23/04/17 1:00 PM,Aston Villa,405,2716643,1:0,Finished
+Preston,466,Mon                                                     24/04/17 8:45 PM,Newcastle,762,2716636,4:1,Finished
+Newcastle,762,Fri                                                     28/04/17 8:45 PM,Cardiff,603,2716648,0:2,Finished
+Burton Albion,2963,Sat                                                     29/04/17 4:00 PM,Barnsley,349,2716644,1:1,Finished
+Huddersfield,1110,Sat                                                     29/04/17 4:00 PM,Birmingham,337,2716645,2:0,Finished
+Aston Villa,405,Sat                                                     29/04/17 4:00 PM,Blackburn,164,2716646,1:0,Finished
+Wolves,543,Sat                                                     29/04/17 4:00 PM,Derby,22,2716649,3:1,Finished
+Brentford,1148,Sat                                                     29/04/17 4:00 PM,Fulham,931,2716650,1:1,Finished
+Sheff Wed,1035,Sat                                                     29/04/17 4:00 PM,Ipswich,677,2716651,0:1,Finished
+Norwich,1123,Sat                                                     29/04/17 4:00 PM,Leeds,399,2716652,3:3,Finished
+Rotherham,1194,Sat                                                     29/04/17 4:00 PM,Preston,466,2716653,1:1,Finished
+Nott'm Forest,703,Sat                                                     29/04/17 4:00 PM,QPR,1039,2716654,2:0,Finished
+Wigan,1071,Sat                                                     29/04/17 4:00 PM,Reading,1032,2716655,1:0,Finished
+Bristol City,698,Sat                                                     29/04/17 4:00 PM,Brighton,1237,2716647,0:1,Finished
+Brighton,1237,Sun                                                     07/05/17 1:00 PM,Aston Villa,405,2716662,1:1,Finished
+Blackburn,164,Sun                                                     07/05/17 1:00 PM,Brentford,1148,2716663,1:3,Finished
+Birmingham,337,Sun                                                     07/05/17 1:00 PM,Bristol City,698,2716664,0:1,Finished
+Reading,1032,Sun                                                     07/05/17 1:00 PM,Burton Albion,2963,2716665,2:4,Finished
+Cardiff,603,Sun                                                     07/05/17 1:00 PM,Huddersfield,1110,2716666,0:3,Finished
+Barnsley,349,Sun                                                     07/05/17 1:00 PM,Newcastle,762,2716667,3:0,Finished
+QPR,1039,Sun                                                     07/05/17 1:00 PM,Norwich,1123,2716668,4:0,Finished
+Ipswich,677,Sun                                                     07/05/17 1:00 PM,Nott'm Forest,703,2716669,3:0,Finished
+Derby,22,Sun                                                     07/05/17 1:00 PM,Rotherham,1194,2716670,1:1,Finished
+Fulham,931,Sun                                                     07/05/17 1:00 PM,Sheff Wed,1035,2716671,1:2,Finished
+Leeds,399,Sun                                                     07/05/17 1:00 PM,Wigan,1071,2716672,1:1,Finished
+Preston,466,Sun                                                     07/05/17 1:00 PM,Wolves,543,2716673,1:0,Finished
+El Dakhlia,22707,Thu                                                     15/09/16 5:00 PM,Aswan SC,22507,2751872,2:0,Finished
+Enppi SC,9218,Thu                                                     15/09/16 5:00 PM,El Nasr Tadeen,53722,2751874,0:4,Finished
+Smouha,23387,Fri                                                     16/09/16 3:00 PM,El Sharkia,39576,2751873,1:2,Finished
+Wadi Degla,18234,Fri                                                     16/09/16 3:00 PM,Petrojet,10957,2751878,1:0,Finished
+El Mokawloon,3369,Sat                                                     17/09/16 3:00 PM,Ittihad Alex,3963,2751877,3:1,Finished
+Tanta SC,23223,Sat                                                     17/09/16 3:00 PM,El Makasa,22702,2751879,3:0,Finished
+El Masry,9094,Sat                                                     17/09/16 3:00 PM,Talaea El Gaish,9219,2751875,2:1,Finished
+Ismaily,3595,Sat                                                     17/09/16 3:00 PM,Al Ahly,7,2751871,1:0,Finished
+Zamalek,664,Wed                                                     21/12/16 6:00 PM,Entag El Harby,23222,2751876,0:1,Finished
+Aswan SC,22507,Thu                                                     22/09/16 3:00 PM,Tanta SC,23223,2758610,1:0,Finished
+Entag El Harby,23222,Thu                                                     22/09/16 3:00 PM,Ismaily,3595,2758614,1:0,Finished
+Al Ahly,7,Thu                                                     22/09/16 3:00 PM,El Mokawloon,3369,2758613,0:2,Finished
+Petrojet,10957,Fri                                                     23/09/16 5:00 PM,El Dakhlia,22707,2758611,1:1,Finished
+El Sharkia,39576,Fri                                                     23/09/16 5:00 PM,Enppi SC,9218,2758617,2:2,Finished
+El Nasr Tadeen,53722,Sat                                                     24/09/16 3:00 PM,El Masry,9094,2758616,2:0,Finished
+Ittihad Alex,3963,Sat                                                     24/09/16 3:00 PM,Wadi Degla,18234,2758612,1:0,Finished
+El Makasa,22702,Sat                                                     24/09/16 3:00 PM,Smouha,23387,2758618,2:0,Finished
+Talaea El Gaish,9219,Wed                                                     19/04/17 8:00 PM,Zamalek,664,2758615,3:0,Finished
+Tanta SC,23223,Wed                                                     28/09/16 3:00 PM,Smouha,23387,2762887,3:2,Finished
+El Masry,9094,Wed                                                     28/09/16 3:00 PM,El Sharkia,39576,2762889,0:1,Finished
+Wadi Degla,18234,Wed                                                     28/09/16 3:00 PM,Al Ahly,7,2762888,2:1,Finished
+Aswan SC,22507,Thu                                                     29/09/16 3:00 PM,Petrojet,10957,2762891,2:0,Finished
+Ismaily,3595,Thu                                                     29/09/16 3:00 PM,Talaea El Gaish,9219,2762892,1:1,Finished
+Zamalek,664,Thu                                                     29/09/16 3:00 PM,El Nasr Tadeen,53722,2762890,0:2,Finished
+Enppi SC,9218,Fri                                                     30/09/16 4:00 PM,El Makasa,22702,2762893,3:0,Finished
+El Dakhlia,22707,Fri                                                     30/09/16 4:00 PM,Ittihad Alex,3963,2762894,3:0,Finished
+El Mokawloon,3369,Fri                                                     30/09/16 4:00 PM,Entag El Harby,23222,2762895,0:2,Finished
+Petrojet,10957,Wed                                                     12/10/16 2:45 PM,Tanta SC,23223,2762896,0:0,Finished
+Ittihad Alex,3963,Wed                                                     12/10/16 2:45 PM,Aswan SC,22507,2762897,0:1,Finished
+El Makasa,22702,Wed                                                     12/10/16 2:45 PM,El Masry,9094,2762898,0:1,Finished
+Talaea El Gaish,9219,Thu                                                     13/10/16 2:45 PM,El Mokawloon,3369,2762899,0:1,Finished
+Smouha,23387,Thu                                                     13/10/16 2:45 PM,Enppi SC,9218,2762900,1:3,Finished
+Entag El Harby,23222,Thu                                                     13/10/16 2:45 PM,Wadi Degla,18234,2762901,2:2,Finished
+El Nasr Tadeen,53722,Fri                                                     14/10/16 4:30 PM,Ismaily,3595,2762902,1:1,Finished
+Al Ahly,7,Sat                                                     15/10/16 7:00 PM,El Dakhlia,22707,2762904,0:2,Finished
+El Sharkia,39576,Sat                                                     24/12/16 6:00 PM,Zamalek,664,2762903,2:0,Finished
+Petrojet,10957,Thu                                                     20/10/16 2:30 PM,Ittihad Alex,3963,2766463,1:2,Finished
+El Masry,9094,Thu                                                     20/10/16 2:30 PM,Smouha,23387,2766464,1:2,Finished
+Aswan SC,22507,Thu                                                     20/10/16 2:30 PM,Al Ahly,7,2766465,2:0,Finished
+Wadi Degla,18234,Fri                                                     21/10/16 3:30 PM,Talaea El Gaish,9219,2766466,1:1,Finished
+El Dakhlia,22707,Fri                                                     21/10/16 3:30 PM,Entag El Harby,23222,2766468,0:0,Finished
+El Mokawloon,3369,Fri                                                     21/10/16 3:30 PM,El Nasr Tadeen,53722,2766467,0:2,Finished
+Ismaily,3595,Sat                                                     22/10/16 2:45 PM,El Sharkia,39576,2766469,0:1,Finished
+Tanta SC,23223,Sat                                                     22/10/16 2:45 PM,Enppi SC,9218,2766471,3:1,Finished
+Zamalek,664,Fri                                                     03/03/17 6:00 PM,El Makasa,22702,2766470,1:0,Finished
+El Nasr Tadeen,53722,Tue                                                     25/10/16 2:45 PM,Wadi Degla,18234,2766472,1:0,Finished
+Talaea El Gaish,9219,Tue                                                     25/10/16 2:45 PM,El Dakhlia,22707,2766473,2:3,Finished
+Al Ahly,7,Tue                                                     25/10/16 2:45 PM,Petrojet,10957,2766475,0:0,Finished
+Entag El Harby,23222,Tue                                                     25/10/16 2:45 PM,Aswan SC,22507,2766474,1:1,Finished
+Ittihad Alex,3963,Wed                                                     26/10/16 2:45 PM,Tanta SC,23223,2766477,0:1,Finished
+El Sharkia,39576,Wed                                                     26/10/16 2:45 PM,El Mokawloon,3369,2766476,2:1,Finished
+El Makasa,22702,Thu                                                     27/10/16 2:45 PM,Ismaily,3595,2766479,1:2,Finished
+Enppi SC,9218,Thu                                                     27/10/16 2:45 PM,El Masry,9094,2766480,1:3,Finished
+Smouha,23387,Thu                                                     27/10/16 2:45 PM,Zamalek,664,2766478,0:0,Finished
+Aswan SC,22507,Sat                                                     29/10/16 2:45 PM,Talaea El Gaish,9219,2769095,0:0,Finished
+Petrojet,10957,Sat                                                     29/10/16 2:45 PM,Entag El Harby,23222,2769096,0:1,Finished
+El Dakhlia,22707,Sat                                                     29/10/16 2:45 PM,El Nasr Tadeen,53722,2769097,2:2,Finished
+Wadi Degla,18234,Sun                                                     30/10/16 1:45 PM,El Sharkia,39576,2769098,1:2,Finished
+El Mokawloon,3369,Sun                                                     30/10/16 1:45 PM,El Makasa,22702,2769099,2:0,Finished
+Ittihad Alex,3963,Sun                                                     30/10/16 1:45 PM,Al Ahly,7,2769100,2:2,Finished
+Tanta SC,23223,Mon                                                     31/10/16 1:45 PM,El Masry,9094,2769101,4:0,Finished
+Ismaily,3595,Mon                                                     31/10/16 1:45 PM,Smouha,23387,2769102,2:1,Finished
+Zamalek,664,Mon                                                     31/10/16 1:45 PM,Enppi SC,9218,2769103,1:2,Finished
+El Makasa,22702,Thu                                                     03/11/16 1:45 PM,Wadi Degla,18234,2769104,2:4,Finished
+El Sharkia,39576,Thu                                                     03/11/16 1:45 PM,El Dakhlia,22707,2769105,1:0,Finished
+Entag El Harby,23222,Thu                                                     03/11/16 1:45 PM,Ittihad Alex,3963,2769106,0:1,Finished
+Smouha,23387,Thu                                                     03/11/16 1:45 PM,El Mokawloon,3369,2769107,1:1,Finished
+El Nasr Tadeen,53722,Thu                                                     03/11/16 1:45 PM,Aswan SC,22507,2769108,1:2,Finished
